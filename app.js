@@ -310,7 +310,7 @@ function initMap() {
         if (!el || !stage) return;
         const r = el.getBoundingClientRect();
         const s = stage.getBoundingClientRect();
-        const pad = 8;
+        const pad = 14;
         let dx = 0, dy = 0;
         if (r.left < s.left + pad) dx = s.left + pad - r.left;
         else if (r.right > s.right - pad) dx = s.right - pad - r.right;

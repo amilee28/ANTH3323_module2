@@ -42,7 +42,8 @@ a { color: inherit; }
   top: 0;
   z-index: 2000;
 }
-.brand { display: flex; align-items: center; gap: 12px; min-width: 260px; }
+.brand { display: flex; align-items: center; gap: 12px; min-width: 260px; text-decoration: none; color: inherit; }
+.brand:hover .brand-title { color: var(--ochre-deep); }
 .brand-seal {
   width: 42px; height: 42px;
   display: grid; place-items: center;
@@ -364,7 +365,10 @@ a { color: inherit; }
 }
 .rich-tip.leaflet-tooltip::before { border-top-color: #d8cbaa; }
 .rich-tip.leaflet-tooltip.tip-shifted::before { display: none; }
-.tip-card { padding: 12px 14px; min-width: 200px; max-width: 300px; }
+/* while a tip is open, clear the two floating overlays at the map corners */
+.map-stage:has(.rich-tip) .map-coordinate,
+.map-stage:has(.rich-tip) .leaflet-control-zoom { opacity: 0; pointer-events: none; }
+.tip-card { padding: 12px 14px; min-width: 200px; max-width: 268px; }
 .tip-kicker { font-size: 10px; letter-spacing: 0.18em; color: #bf7b3f; font-weight: 700; margin-bottom: 3px; }
 .tip-title { font-family: var(--serif); font-size: 17px; font-weight: 700; margin-bottom: 8px; }
 .tip-terms-label { font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #8b9795; margin-bottom: 4px; }
