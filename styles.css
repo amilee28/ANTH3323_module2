@@ -368,7 +368,9 @@ a { color: inherit; }
 /* while a tip is open, clear the two floating overlays at the map corners */
 .map-stage:has(.rich-tip) .map-coordinate,
 .map-stage:has(.rich-tip) .leaflet-control-zoom { opacity: 0; pointer-events: none; }
-.tip-card { padding: 12px 14px; min-width: 200px; max-width: 268px; white-space: normal; }
+.rich-tip.leaflet-tooltip { white-space: normal; }
+.rich-tip.leaflet-tooltip .tip-card { white-space: normal; }
+.tip-card { padding: 12px 14px; min-width: 240px; max-width: 340px; white-space: normal; }
 .tip-kicker { font-size: 10px; letter-spacing: 0.18em; color: #bf7b3f; font-weight: 700; margin-bottom: 3px; }
 .tip-title { font-family: var(--serif); font-size: 17px; font-weight: 700; margin-bottom: 8px; }
 .tip-terms-label { font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #8b9795; margin-bottom: 4px; }
