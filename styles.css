@@ -314,7 +314,7 @@ a { color: inherit; }
   left: 12px;
   right: 12px;
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   pointer-events: none;
 }
 .map-label, .map-coordinate {

@@ -686,8 +686,6 @@ function setExploreMode(mode) {
   document.getElementById('uncertainBtn').classList.remove('active');
 
   document.getElementById('panelTitle').textContent = mode === 'photos' ? '田野照片' : '田野筆記';
-  document.getElementById('mapLabelText').textContent = mode === 'photos'
-    ? '東涌鄉村田野照片地圖' : '東涌鄉村田野地圖';
 
   /* Field-note rasters + village pins belong to the notes mode; the photo cluster
      owns the map in photos mode. Layer panel stays in sync via buildLayerPanel(). */
