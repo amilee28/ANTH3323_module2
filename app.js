@@ -300,21 +300,30 @@ function initMap() {
         { className: 'rich-tip', direction: 'top', offset: [0, -4], opacity: 1 }
       );
       marker.on('click', () => selectVillage(feature, marker));
-      /* The tip is wide (keywords + collocates), so flip it sideways when the
-         pin sits near the left/right edge of the stage instead of letting it
-         get clipped by the map container. */
+      /* The tip is now much taller (keywords + collocates). Leaflet anchors
+         it above the pin regardless of available room, so nudge it back into
+         the map stage when it would be clipped. */
       marker.on('tooltipopen', () => {
         const tip = marker.getTooltip();
-        if (!tip) return;
-        const pt = map.latLngToContainerPoint(marker.getLatLng());
-        const w = map.getSize().x;
-        let dir = 'top';
-        if (pt.x > w * 0.66) dir = 'left';
-        else if (pt.x < w * 0.34) dir = 'right';
-        if (tip.options.direction !== dir) {
-          tip.options.direction = dir;
-          if (typeof tip._setPosition === 'function') tip._setPosition();
+        const el = tip && tip.getElement && tip.getElement();
+        const stage = document.querySelector('.map-stage');
+        if (!el || !stage) return;
+        const r = el.getBoundingClientRect();
+        const s = stage.getBoundingClientRect();
+        const pad = 8;
+        let dx = 0, dy = 0;
+        if (r.left < s.left + pad) dx = s.left + pad - r.left;
+        else if (r.right > s.right - pad) dx = s.right - pad - r.right;
+        if (r.top < s.top + pad) dy = s.top + pad - r.top;
+        else if (r.bottom > s.bottom - pad) dy = s.bottom - pad - r.bottom;
+        if (Math.abs(dx) < 1 && Math.abs(dy) < 1) {
+          el.classList.remove('tip-shifted');
+          return;
         }
+        const m = (el.style.transform || '').match(/translate3d\(([-\d.]+)px,\s*([-\d.]+)px/);
+        if (!m) return;
+        el.style.transform = 'translate3d(' + (Number(m[1]) + dx) + 'px,' + (Number(m[2]) + dy) + 'px,0px)';
+        el.classList.add('tip-shifted');
       });
       villageMarkerMap.set(p.village_id, marker);
       return marker;
