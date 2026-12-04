@@ -1,0 +1,54 @@
+{
+    "version": "0.0.113",
+    "plot_id": "19548176-efb7-11f1-8357-fe12c78780db",
+    "output_directory": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v08",
+    "layouts": {
+        "umap": {
+            "variants": [
+                {
+                    "n_neighbors": 15,
+                    "min_dist": 0.01,
+                    "layout": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v08/data/layouts/umap-19548176-efb7-11f1-8357-fe12c78780db.json",
+                    "jittered": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v08/data/layouts/umap-jittered-19548176-efb7-11f1-8357-fe12c78780db.json"
+                }
+            ]
+        },
+        "alphabetic": {
+            "layout": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v08/data/layouts/grid-19548176-efb7-11f1-8357-fe12c78780db.json"
+        },
+        "grid": {
+            "layout": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v08/data/layouts/rasterfairy-19548176-efb7-11f1-8357-fe12c78780db.json"
+        },
+        "categorical": {
+            "layout": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v08/data/layouts/categorical-19548176-efb7-11f1-8357-fe12c78780db.json",
+            "labels": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v08/data/layouts/categorical-labels-19548176-efb7-11f1-8357-fe12c78780db.json"
+        },
+        "date": false,
+        "geographic": null,
+        "custom": null
+    },
+    "initial_layout": "umap",
+    "point_sizes": {
+        "min": 0,
+        "grid": 0.2,
+        "max": 0.24,
+        "scatter": 0.04000000000000001,
+        "initial": 0.04000000000000001,
+        "categorical": 0.12,
+        "geographic": 0.005000000000000001
+    },
+    "imagelist": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v08/data/imagelists/imagelist-19548176-efb7-11f1-8357-fe12c78780db.json",
+    "atlas_dir": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v08/data/atlases/19548176-efb7-11f1-8357-fe12c78780db",
+    "metadata": true,
+    "default_hotspots": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v08/data/hotspots/hotspot-19548176-efb7-11f1-8357-fe12c78780db.json",
+    "custom_hotspots": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v08/data/hotspots/user_hotspots.json",
+    "gzipped": false,
+    "config": {
+        "sizes": {
+            "atlas": 2048,
+            "cell": 32,
+            "lod": 128
+        }
+    },
+    "creation_date": "04-December-2026-15:48:39"
+}

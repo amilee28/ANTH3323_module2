@@ -1,0 +1,89 @@
+[
+    {
+        "images": [
+            12,
+            19,
+            20,
+            21,
+            22,
+            25,
+            26,
+            27,
+            28,
+            32,
+            33
+        ],
+        "img": "B22P10.jpg",
+        "layout": "inception_vectors",
+        "label": "Cluster 1"
+    },
+    {
+        "images": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            11,
+            13,
+            15,
+            23,
+            44
+        ],
+        "img": "B25P115.jpg",
+        "layout": "inception_vectors",
+        "label": "Cluster 2"
+    },
+    {
+        "images": [
+            24,
+            29,
+            30,
+            31,
+            34,
+            35,
+            36,
+            37,
+            38
+        ],
+        "img": "B22P15.jpg",
+        "layout": "inception_vectors",
+        "label": "Cluster 3"
+    },
+    {
+        "images": [
+            3,
+            5,
+            6,
+            8,
+            10,
+            14,
+            18,
+            39
+        ],
+        "img": "B25P110.jpg",
+        "layout": "inception_vectors",
+        "label": "Cluster 4"
+    },
+    {
+        "images": [
+            40,
+            41,
+            42,
+            43
+        ],
+        "img": "B25P114.jpg",
+        "layout": "inception_vectors",
+        "label": "Cluster 5"
+    },
+    {
+        "images": [
+            9,
+            16,
+            17
+        ],
+        "img": "B19P05.jpg",
+        "layout": "inception_vectors",
+        "label": "Cluster 6"
+    }
+]

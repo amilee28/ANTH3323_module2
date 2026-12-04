@@ -1,0 +1,4473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http://www.gexf.net/1.2draft/viz" version="1.2">
+  <meta lastmodifieddate="2026-12-04">
+    <creator>尋村記：1992年東涌鄉村田野檔案</creator>
+    <description>7 份田野報告的人物關係網絡：五類跨村落聯繫＋四主題；node/edge 皆含 label 與出處行號</description>
+  </meta>
+  <graph mode="static" defaultedgetype="directed">
+    <attributes class="node" mode="static">
+      <attribute id="na0" title="NodeType" type="string"/>
+      <attribute id="na1" title="Age" type="string"/>
+      <attribute id="na2" title="Village" type="string"/>
+      <attribute id="na3" title="Role" type="string"/>
+      <attribute id="na4" title="SourceReport" type="string"/>
+      <attribute id="na5" title="Lines" type="string"/>
+      <attribute id="na6" title="DataSource" type="string"/>
+      <attribute id="na7" title="Tier" type="string"/>
+      <attribute id="na8" title="Aliases" type="string"/>
+      <attribute id="na9" title="Coverage" type="string"/>
+      <attribute id="na10" title="PhotoCount" type="integer"/>
+      <attribute id="na11" title="Note" type="string"/>
+    </attributes>
+    <attributes class="edge" mode="static">
+      <attribute id="ea0" title="Relation" type="string"/>
+      <attribute id="ea1" title="SourceRef" type="string"/>
+      <attribute id="ea2" title="Report" type="string"/>
+      <attribute id="ea3" title="Quote" type="string"/>
+    </attributes>
+    <nodes>
+      <node id="rep_001" label="T03D02">
+        <attvalues>
+          <attvalue for="na0" value="report"/>
+        </attvalues>
+        <viz:color r="96" g="96" b="96"/>
+        <viz:size value="10"/>
+      </node>
+      <node id="per_T03D02_01" label="何金娣">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="60 歲"/>
+          <attvalue for="na2" value="上嶺皮村"/>
+          <attvalue for="na3" value="受訪者／清潔工"/>
+          <attvalue for="na4" value="T03D02"/>
+          <attvalue for="na5" value="L1–7"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="任清潔工三十多年，負責石榴埔村、南峯村、牛坳村道路及兩個公廁；丈夫拐腿入住老人院。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="vil_002" label="上嶺皮村">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D02_02" label="何福林（＝何伯）">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="64 歲"/>
+          <attvalue for="na2" value="上嶺皮村 No.50"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D02"/>
+          <attvalue for="na5" value="L270–451"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na8" value="何伯"/>
+          <attvalue for="na11" value="曾任打墳墓石工作、50 多歲退休；獨居，太太與兒子住鴨脷洲；談大王爺、伯公與拜神。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D02_03" label="鄭滿洪">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="61 歲"/>
+          <attvalue for="na2" value="上嶺皮村"/>
+          <attvalue for="na3" value="村代表／1968 年起任村長"/>
+          <attvalue for="na4" value="T03D02"/>
+          <attvalue for="na5" value="L455–669"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="住群英堂隔鄰；談太公屋、分家與長子供奉祖先的責任；大嫂遷馬灣涌時把祖先神位一併搬去。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D02_04" label="李老太（本姓鄭）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="84 歲"/>
+          <attvalue for="na2" value="居 䃟頭村，夫家上嶺皮"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D02"/>
+          <attvalue for="na5" value="L62–266"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="福記號；兩次訪問記錄最完整，談媒人婚姻、離婚、分家、侯王廟與群英堂；自言祖先居東涌已有四五代。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="vil_003" label="䃟頭村">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D02_05" label="李先生（福記號老闆）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="60 多歲"/>
+          <attvalue for="na2" value="上嶺皮／店在下嶺皮"/>
+          <attvalue for="na3" value="店主／李老太之子"/>
+          <attvalue for="na4" value="T03D02"/>
+          <attvalue for="na5" value="L13–77"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="代理李錦記蠔油與阿波羅雪糕；常赴香港洽談生意；在下嶺皮開設福記士多。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D02_06" label="鄺太">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="37 歲"/>
+          <attvalue for="na2" value="東涌出生，居沙田富豪花園"/>
+          <attvalue for="na3" value="受訪者／李老太孫女"/>
+          <attvalue for="na4" value="T03D02"/>
+          <attvalue for="na5" value="L17、L46–58"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na8" value="李先生細女兒／李老太孫女"/>
+          <attvalue for="na11" value="冠夫姓；＝李先生細女兒＝李老太孫女；家庭主婦，與福記號一同受訪。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="vil_004" label="沙田">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="香港市區"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D02_07" label="李老太的新抱">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="結婚時 24 歲"/>
+          <attvalue for="na2" value="娘家牛凹→上嶺皮"/>
+          <attvalue for="na3" value="家屬"/>
+          <attvalue for="na4" value="T03D02"/>
+          <attvalue for="na5" value="L178–179"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="未出嫁前居牛凹，兒子 23 歲；屬婚入上嶺皮的例子。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D02_08" label="叔伯大佬">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="97 歲"/>
+          <attvalue for="na2" value="上嶺皮"/>
+          <attvalue for="na3" value="家屬"/>
+          <attvalue for="na4" value="T03D02"/>
+          <attvalue for="na5" value="L184–186"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="有 7 男孫、2 女孫。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D02_09" label="下嶺皮餐廳曾老闆">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="居上嶺皮，由梅窩過繼來"/>
+          <attvalue for="na3" value="店主／過繼"/>
+          <attvalue for="na4" value="T03D02"/>
+          <attvalue for="na5" value="L201–202"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="梅窩→上嶺皮／下嶺皮，兼經濟與親屬兩類跨村線索。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="vil_005" label="梅窩">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="大嶼山其他"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D02_10" label="廟祝（侯王廟）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="侯王廟"/>
+          <attvalue for="na3" value="宗教職人"/>
+          <attvalue for="na4" value="T03D02"/>
+          <attvalue for="na5" value="L583–601"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="由外面請回來，月薪二千多元，主持問杯。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D02_11" label="李老太家屬群">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="上嶺皮／大角咀／沙田"/>
+          <attvalue for="na3" value="家屬"/>
+          <attvalue for="na4" value="T03D02"/>
+          <attvalue for="na5" value="L66–88、L206–217"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="兒子、新抱、大孫、細男孫、大孫女（大角咀買樓）、二孫女（居沙田）等。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="rep_006" label="T03D03">
+        <attvalues>
+          <attvalue for="na0" value="report"/>
+        </attvalues>
+        <viz:color r="96" g="96" b="96"/>
+        <viz:size value="10"/>
+      </node>
+      <node id="per_T03D03_01" label="孔吉祥（孔伯一）">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="85 歲"/>
+          <attvalue for="na2" value="下嶺皮村"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L1–41"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na8" value="孔伯（一）"/>
+          <attvalue for="na11" value="喪偶獨居祖屋；曾任海關緝私、餐館、油麻地小輪，67 歲退休。文中亦稱「孔伯」，與 81 歲孔伯為不同兩人。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="vil_007" label="下嶺皮村">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D03_02" label="孔昭臨／照臨">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="下嶺皮／馬灣涌 101 號"/>
+          <attvalue for="na3" value="聯和號士多店主"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L9–17"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na8" value="孔照臨"/>
+          <attvalue for="na11" value="父親過繼到孔吉祥大哥一房；打理馬灣涌村 101 號士多；育二子一女。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D03_03" label="楊先生">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="40 多歲"/>
+          <attvalue for="na2" value="下嶺皮村 38 號"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L43–99"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="與妻子同住；曾做印刷、五金、海員二十多年，現做散工。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D03_04" label="馮嬌">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="75 歲"/>
+          <attvalue for="na2" value="下嶺皮村"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L138–183"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="十幾歲與父母由大陸清遠來，非當地原居民；獨居。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D03_05" label="張美拉">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="75 歲"/>
+          <attvalue for="na2" value="本身大澳人，夫姓孔"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L215–284"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="18 歲結婚、天主教徒，仍燒金銀衣紙給侯王；老爺孔長福，養女麗瑤居屯門老人院。〔修正：非調查隊署名〕"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="vil_008" label="大澳">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="大嶼山其他"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D03_06" label="孔長福">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="下嶺皮"/>
+          <attvalue for="na3" value="家屬（家翁，已故）"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L218–219"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="張美拉的老爺，商人，死後遺下房地。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D03_07" label="麗瑤">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="屯門老人院"/>
+          <attvalue for="na3" value="家屬（養女）"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L225"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="張美拉養女。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="vil_009" label="屯門">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="香港市區"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D03_08" label="孔伯（二）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="81 歲"/>
+          <attvalue for="na2" value="下嶺皮村"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L102–135"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="海員、1945 赴美、1980 回港、已入美國籍並領美金養老金；與孔吉祥 85 歲為不同兩人。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D03_09" label="孔太（一）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="女兒 30 歲"/>
+          <attvalue for="na2" value="廣州人"/>
+          <attvalue for="na3" value="家屬"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L105"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="81 歲孔伯之妻；與 61 歲孔太為不同兩人。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="vil_010" label="廣州">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="海外／大陸"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D03_10" label="孔太（二）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="61 歲"/>
+          <attvalue for="na2" value="原居香港→下嶺皮"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L286–334"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="經媒人介紹嫁入東涌，曾在葵芳酒樓賣點心至退休。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="vil_011" label="香港">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="香港市區"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D03_11" label="孔伯（81 歲）的姐姐">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="九十多歲"/>
+          <attvalue for="na2" value="下嶺皮→上嶺皮"/>
+          <attvalue for="na3" value="家屬"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L114–115"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="嫁到上嶺皮，新年一起吃飯、清明或一同拜祖先。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D03_12" label="鍾老太">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="70 歲"/>
+          <attvalue for="na2" value="本身姓羅、石門甲人，住下嶺皮"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L185–213"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="獨居；大伯娶香港人、全家住香港。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D03_13" label="馮嬌的媳婦（姓樊）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="碼頭附近／水上人"/>
+          <attvalue for="na3" value="家屬（已故）"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L174–176"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="在東涌結識及結婚，屬婚入例子。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D03_14" label="郵差／ALAN">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="—"/>
+          <attvalue for="na3" value="字不清，或為在場者"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L133"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="轉錄字跡不清，暫不判定身分。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D03_15" label="孔昭臨家屬等">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="下嶺皮／香港"/>
+          <attvalue for="na3" value="家屬"/>
+          <attvalue for="na4" value="T03D03"/>
+          <attvalue for="na5" value="L10–17、L44–45、L191–194、L217、L286–292"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="孔昭臨二子一女（開汽車修理行、抓的士、按摩女郎）、楊先生妻子子女、張美拉的丈夫及妾侍、孔太丈夫與女兒。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="rep_012" label="T03D04">
+        <attvalues>
+          <attvalue for="na0" value="report"/>
+        </attvalues>
+        <viz:color r="96" g="96" b="96"/>
+        <viz:size value="10"/>
+      </node>
+      <node id="per_T03D04_01" label="黃偉民">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="24 歲"/>
+          <attvalue for="na2" value="黃家圍"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L58–108"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="與父母、婆婆、兄弟妹共住；有拜龍井頭村之神位①。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="vil_013" label="黃家圍">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D04_02" label="黃樹生">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="黃家圍"/>
+          <attvalue for="na3" value="神位主人"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L194–203"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="很久以前去了外地、回港已 60 多歲、在東涌無後人；與黃樹根為不同兩人。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D04_03" label="黃樹根">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="76 歲"/>
+          <attvalue for="na2" value="黃家圍 ① 屋"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L206–319"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="曾耕田、建築，66 歲退休、田屋出租；因黃家圍沒有大王爺而到龍井頭拜祭。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D04_04" label="黃結林">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="66 歲"/>
+          <attvalue for="na2" value="黃家圍及龍井頭"/>
+          <attvalue for="na3" value="兩村村長／鄉事委員會副主席"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L322–478"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="72 年開始做村長、74 年任副主席、83 年前後退休；手抄族譜由第十三世至其孫第卅一世；談東涌道以外發展與污染。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="vil_014" label="龍井頭">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D04_05" label="黃小姐（黃結林細女）">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="二十多歲"/>
+          <attvalue for="na2" value="住屯門"/>
+          <attvalue for="na3" value="受訪者／地產經紀"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L479–500"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="前年結婚；年初三與大仔之子回村。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D04_06" label="孔小姐">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="下嶺皮"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L491–501"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="黃小姐的女朋友；稱孔吉祥「阿伯」，是其鄰居的兄弟。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D04_07" label="孔吉祥">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="下嶺皮"/>
+          <attvalue for="na3" value="孔小姐稱「阿伯」"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L492"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="與 T03D03 的 85 歲孔吉祥疑為同一人（跨報告）。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D04_08" label="牛凹村姓楊女、姓張丈夫">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="牛凹村"/>
+          <attvalue for="na3" value="招贅婚個案"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L363–366"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="夫獲女方家產，所生之子一跟母姓一跟父姓。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D04_09" label="黃家圍一老婦">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="70 餘歲"/>
+          <attvalue for="na2" value="黃家圍"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L21–33"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="1990 年仍做泥工挖坑修路、海邊鑿蠔肉賣酒樓。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D04_10" label="黃太（姓李）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="石榴灣／沙螺灣→黃家圍"/>
+          <attvalue for="na3" value="受訪者／校工"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L39–55"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="東涌官立小學校工及煮飯；三名兒女在梅窩中學。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D04_11" label="黃先生（72 歲）／黃太太（63 歲）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="72／63 歲"/>
+          <attvalue for="na2" value="黃家圍屋 ①"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L115–171"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="由大陸來、去年才回大嶼山；黃先生認為「已出嫁之女兒」不算屋企人；幼女未婚。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D04_12" label="黃先生之兒子">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="30–40 歲"/>
+          <attvalue for="na2" value="黃家圍／香港"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L174–191"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="酒樓工作，重陽節才回來祭祖。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D04_13" label="黃先生（12/2/92 侯王廟旁）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="黃家圍原居民"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L505–529"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="63 年因水塘截斷水源到香港；剛拜完侯王及天后。與 72 歲黃先生不同人。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D04_14" label="黃伯">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="黃結林隔鄰"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L352–354"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="其爺是「過房」。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D04_15" label="黃樹根之兒子、媳婦、孫子／黃結林之太太">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="黃家圍"/>
+          <attvalue for="na3" value="家屬"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L301–319"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="稱謂辨識不清，暫列為家屬群。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D04_16" label="廟祝（設村口神位 ②）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="黃家圍"/>
+          <attvalue for="na3" value="宗教職人"/>
+          <attvalue for="na4" value="T03D04"/>
+          <attvalue for="na5" value="L108"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="村口神位設置者。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="rep_015" label="T03D06">
+        <attvalues>
+          <attvalue for="na0" value="report"/>
+        </attvalues>
+        <viz:color r="96" g="96" b="96"/>
+        <viz:size value="10"/>
+      </node>
+      <node id="per_T03D06_01" label="羅際群">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="70 餘歲"/>
+          <attvalue for="na2" value="石榴埔村 42 號"/>
+          <attvalue for="na3" value="受訪者／曾任鄉事委員會秘書"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L1–9"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="廣東雲浮人，肇慶師範專科學校、羅香林學生；曾任兩年（東涌）鄉事委員會秘書；申請恢復東涌航線。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="vil_016" label="石榴埔村">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D06_02" label="羅香林">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="—"/>
+          <attvalue for="na3" value="學者（非村民）"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L3–4"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="羅際群的老師，著名史學家；屬報告提及的外部人物。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D06_03" label="羅錦輝（原名羅金帶）">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="石榴埔村 23 號"/>
+          <attvalue for="na3" value="村長／鄉事委員會總務／鄉議局議員"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L61–107"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na8" value="羅金帶（原名；與其母標記衝突）"/>
+          <attvalue for="na11" value="1964 年赴美國波士頓經營餐館酒樓夜總會、旺角有住所、每星期回東涌兩次；祖父羅植臣曾做官。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D06_04" label="羅植臣">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="—"/>
+          <attvalue for="na3" value="家屬（祖父）"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L65"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="羅錦輝祖父，曾做官。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D06_05" label="羅豫章">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="石榴埔村"/>
+          <attvalue for="na3" value="太公／眾屋（祠堂）名"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L18–20、L97"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="「眾屋其實是祠堂，內供羅門堂上歷代祖先之神位」。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D06_06" label="余錦輝（余伯）">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="67 歲"/>
+          <attvalue for="na2" value="石榴埔村 37 號"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L149–171"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="廣東東莞偷渡來港、啟德機場散工→元朗種田→種薑花送旺角花墟；不信任何宗教但每年出錢支持神功戲。與羅錦輝不同人。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D06_07" label="漢輝">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="石榴埔村"/>
+          <attvalue for="na3" value="渡假屋屋主"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L147"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="漢輝渡假屋屋主。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D06_08" label="唐傑、唐軒">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="石榴埔村"/>
+          <attvalue for="na3" value="郭婆婆兒子的「字」"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L187"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="結婚成人時立紙牌所用之字。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D06_09" label="羅張氏">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="石榴埔 3 號（娘家茅坪）"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L11–25"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="丈夫已過世、一子駕車、兩孫 15／12 歲；郊外家茅坪客家人。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="vil_017" label="茅坪">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="大嶼山其他"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D06_10" label="被訪者婆婆">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="65 歲"/>
+          <attvalue for="na2" value="石榴埔 3 號"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L27–47"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="拜伯公→進祠堂→午後往石門甲村口玄壇古廟酬神；與羅張氏同門牌，可疑同一人／同戶。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D06_11" label="李婆婆（羅門李氏）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="七十多歲"/>
+          <attvalue for="na2" value="石門甲→石榴埔 6 號"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L51–57"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="從石門甲嫁過來、獨居。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D06_12" label="羅錦輝之母親">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="67 歲"/>
+          <attvalue for="na2" value="石榴埔 23 號"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L109–143"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="文中又記作「羅金帶」，談妖精施法、眼疾與兒子移民；與村長本人之原名標記衝突。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D06_13" label="郭婆婆（T03D06#13）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="80 多歲"/>
+          <attvalue for="na2" value="白芒→石榴埔 8.9.10 號"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L177–190"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="夫姓羅、從白芒嫁過來，育四子；與 T03D08 莫家村郭婆婆為不同人。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="vil_018" label="白芒">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="大嶼山其他"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D06_14" label="李婆婆（91.92）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="石榴埔祖屋／現住馬灣涌明記士多"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L192–201"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="每朝回村餵雞；與 L51 李婆婆可疑同一人／不同住處。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D06_15" label="錦華士多之東主">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="馬灣涌／石榴埔"/>
+          <attvalue for="na3" value="店主"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L85–87"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="姓曾原居民，為石榴埔兩戶姓曾之一。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D06_16" label="廟祝（主持擲聖杯）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="石榴埔"/>
+          <attvalue for="na3" value="宗教職人"/>
+          <attvalue for="na4" value="T03D06"/>
+          <attvalue for="na5" value="L107"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="炮會擲聖杯由廟祝主持。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="rep_019" label="T03D08">
+        <attvalues>
+          <attvalue for="na0" value="report"/>
+        </attvalues>
+        <viz:color r="96" g="96" b="96"/>
+        <viz:size value="10"/>
+      </node>
+      <node id="per_T03D08_01" label="莫樹齡（莫生／莫先生）">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="65 歲"/>
+          <attvalue for="na2" value="莫家村"/>
+          <attvalue for="na3" value="村代表／村長"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L1、L303、L353–445"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na8" value="莫生／莫先生"/>
+          <attvalue for="na11" value="退休公務員（漁農署）、住過堅尼地道；任村代表五年；主持分家、祭祖、炮會、侯王誕、婚喪嫁娶，行族長職能。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="vil_020" label="莫家村">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D08_02" label="莫羅玉妹／羅玉妹／莫太">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="60 歲"/>
+          <attvalue for="na2" value="石榴埔→莫家村"/>
+          <attvalue for="na3" value="受訪者／莫樹齡妻"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L7、L21–23、L251、L305、L349"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na8" value="羅玉妹／莫太"/>
+          <attvalue for="na11" value="從石榴埔嫁來（表親婚姻、屬較疏）；受僱泥工／香港中文大學考古隊、幫鄧聰做工，日薪 200→250 元。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_03" label="莫樹生">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="莫家村"/>
+          <attvalue for="na3" value="莫樹齡堂兄（1991.12.30 去世）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L29、L111–119、L169–171、L357、L393"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="單人戶／無子（只有一女），臨終前由兄弟堂兄弟開會指定侄子過繼繼承，日後負責拜祭原業主。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_04" label="莫裕生">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="莫家村"/>
+          <attvalue for="na3" value="始祖三房中最小的兒子"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L41–57"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="「莫裕生堂」即祠堂；莫家村共同祖先已傳 23 代、始祖有三子故分三房。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_05" label="莫興財">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="第二房，一直居馬灣涌"/>
+          <attvalue for="na3" value="親屬／屋主"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L261、L359、L371"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="鄧聰住其屋；「莫業才」與之音近，待確認是否異寫。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_06" label="莫業才、莫廣發">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="莫家村大戶"/>
+          <attvalue for="na3" value="族人（25／23 人戶）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L31–33"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="戶口規模記錄；莫業才音近莫興財。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_07" label="莫麗雲">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="33 歲"/>
+          <attvalue for="na2" value="屯門蝴蝶邨"/>
+          <attvalue for="na3" value="家屬（大女）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L307、L333"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="家庭主婦；夫姓唐。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_08" label="唐甘銘、唐疾遠、唐藹淳">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="屯門"/>
+          <attvalue for="na3" value="家屬（莫麗雲子女）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L309–311"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="莫樹齡外孫，夫姓唐。〔修正：張姓三子女屬莫麗歡〕"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_09" label="莫麗棠">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="30 歲"/>
+          <attvalue for="na2" value="莫家村 32 號"/>
+          <attvalue for="na3" value="家屬（二子）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L313、L335"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="水務局任職。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_10" label="莫麗歡">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="27 歲"/>
+          <attvalue for="na2" value="貝澳"/>
+          <attvalue for="na3" value="家屬（三女）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L315、L337"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="家庭主婦；夫姓張。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="vil_021" label="貝澳">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="大嶼山其他"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D08_11" label="張韻靜、張允浩、張韻瑩">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="貝澳"/>
+          <attvalue for="na3" value="家屬（莫麗歡子女）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L317、L515–517"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="莫樹齡外孫，夫姓張；張韻靜 3 月 7 日滿一歲。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_12" label="莫禮屏">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="25 歲"/>
+          <attvalue for="na2" value="青衣長發邨"/>
+          <attvalue for="na3" value="家屬（四女）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L319、L339"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="會計文員（屯門）。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="vil_022" label="青衣">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="香港市區"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D08_13" label="莫麗珊">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="22 歲"/>
+          <attvalue for="na2" value="青衣長發邨"/>
+          <attvalue for="na3" value="家屬（五女）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L321、L341"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="會計文員（葵涌）。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_14" label="莫禮熾">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="20 歲"/>
+          <attvalue for="na2" value="青衣長發邨"/>
+          <attvalue for="na3" value="家屬（六子）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L323、L343"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="速遞工作（觀塘）。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_15" label="莫禮奇">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="18 歲"/>
+          <attvalue for="na2" value="莫家村 32 號"/>
+          <attvalue for="na3" value="家屬（七子）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L221、L325、L345"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="梅窩讀中五。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_16" label="莫禮斌">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="16 歲"/>
+          <attvalue for="na2" value="莫家村 32 號"/>
+          <attvalue for="na3" value="家屬（八子）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L327、L347"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="梅窩讀中二。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_17" label="黃火蘭">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="75 歲"/>
+          <attvalue for="na2" value="莫家村七號"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L603–613"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="14/3/92 丈夫剛過世。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D08_18" label="吳嬸">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="塘福水口→莫家村"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L575–589"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="由塘福水口嫁來、喪夫、兩子。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D08_19" label="郭婆婆（T03D08#19）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="莫家村三十號"/>
+          <attvalue for="na3" value="受訪者／看屋"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L593、L599"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="無子無女、不用拜神；與 T03D06 石榴埔郭婆婆為不同人。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D08_20" label="大女婿（唐）／二女婿（張）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="屯門／貝澳"/>
+          <attvalue for="na3" value="家屬"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L463–491"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="談東涌路擴闊、青馬大橋、環大嶼山道路網。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D08_21" label="石榴埔巫婆">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="石榴埔"/>
+          <attvalue for="na3" value="巫醫（已故多年）"/>
+          <attvalue for="na4" value="T03D08"/>
+          <attvalue for="na5" value="L253–257"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="村民飲神茶。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="rep_023" label="T03D09">
+        <attvalues>
+          <attvalue for="na0" value="report"/>
+        </attvalues>
+        <viz:color r="96" g="96" b="96"/>
+        <viz:size value="10"/>
+      </node>
+      <node id="per_T03D09_01" label="莊朱才／莊朱才述／朱才述">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="72 歲"/>
+          <attvalue for="na2" value="石門甲村 21 號"/>
+          <attvalue for="na3" value="東涌鄉事委員會主席 20 多年"/>
+          <attvalue for="na4" value="T03D09"/>
+          <attvalue for="na5" value="L42–53"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na8" value="莊朱才述／朱才述"/>
+          <attvalue for="na11" value="育五女三子；述石門甲為東涌最老村子、雜姓村（羅、汪）、東涌 15–16 條村約三千人。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="vil_024" label="石門甲村">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D09_02" label="莊世雄">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="18 歲"/>
+          <attvalue for="na2" value="石門甲村"/>
+          <attvalue for="na3" value="莊村長次子／受訪者"/>
+          <attvalue for="na4" value="T03D09"/>
+          <attvalue for="na5" value="L57–74"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="家庭概念只包括父母兄弟；談侯王爺避邪、每日上香兩次、玄壇古廟鍾武官。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D09_03" label="鍾武官">
+        <attvalues>
+          <attvalue for="na0" value="person_named"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="玄壇古廟"/>
+          <attvalue for="na3" value="神像名（非人物）"/>
+          <attvalue for="na4" value="T03D09"/>
+          <attvalue for="na5" value="L62–63"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="旁為文官、土地神；與 T03D06 石榴埔婆婆赴玄壇古廟酬神互證。"/>
+        </attvalues>
+        <viz:color r="47" g="108" b="104"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="per_T03D09_04" label="羅伯">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="80 多歲"/>
+          <attvalue for="na2" value="石門甲 10 號"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D09"/>
+          <attvalue for="na5" value="L3–33"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="海員行船三十多年、六十年代退休、獨居；家中無祭祀用具，卻每年看神功戲及拜侯王爺；投訴華都福利金。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D09_05" label="華都老闆娘">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="石門甲"/>
+          <attvalue for="na3" value="店主"/>
+          <attvalue for="na4" value="T03D09"/>
+          <attvalue for="na5" value="L30–33"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="羅伯指其貨品貴、欺騙福利金。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D09_06" label="莊世雄母親">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="石門甲"/>
+          <attvalue for="na3" value="家屬"/>
+          <attvalue for="na4" value="T03D09"/>
+          <attvalue for="na5" value="L64"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="觀音、平安橋立碑避邪。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D09_07" label="䃟頭村一戶">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="老母 80 多歲"/>
+          <attvalue for="na2" value="䃟頭村→市區"/>
+          <attvalue for="na3" value="婚出例子"/>
+          <attvalue for="na4" value="T03D09"/>
+          <attvalue for="na5" value="L26–28"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="一對同村男女結婚後搬市區、留下老母獨守空屋。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="vil_025" label="市區">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="香港市區"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="per_T03D09_08" label="石門甲 9 號娶新婦">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="石門甲／已移民美國"/>
+          <attvalue for="na3" value="婚姻＋移民回流"/>
+          <attvalue for="na4" value="T03D09"/>
+          <attvalue for="na5" value="L35–36"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="有喜事才回港。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="vil_026" label="美國">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="海外／大陸"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="rep_027" label="T03D10">
+        <attvalues>
+          <attvalue for="na0" value="report"/>
+        </attvalues>
+        <viz:color r="96" g="96" b="96"/>
+        <viz:size value="10"/>
+      </node>
+      <node id="per_T03D10_02" label="陳伯">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="80 歲"/>
+          <attvalue for="na2" value="龍井頭 ⓐ"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D10"/>
+          <attvalue for="na5" value="L43–66"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="與太太住兩層屋，下層分租電燈公司工人；年青時海員、60 歲退休；說龍井頭姓陳、黃家圍姓黃。伯公／大王爺／侯王爺混用。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D10_03" label="陳老太">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="80 歲"/>
+          <attvalue for="na2" value="下嶺皮→龍井頭 ⓑ"/>
+          <attvalue for="na3" value="受訪者"/>
+          <attvalue for="na4" value="T03D10"/>
+          <attvalue for="na5" value="L82–247"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="不肯說自己名字；本是下嶺皮人、18 歲嫁入此村；獨居種菜養雞；一子已婚在紅磡工作；稱神位②為「大王伯公」。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D10_04" label="屋 ⓓ 的男性青年、中年女性">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="龍井頭 ⓓ"/>
+          <attvalue for="na3" value="未訪問"/>
+          <attvalue for="na4" value="T03D10"/>
+          <attvalue for="na5" value="L70–78"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="可能是母子，報告僅記錄在戶觀察。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D10_05" label="陳老太的兒子／陳伯的弟弟／陳伯太太">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="龍井頭／紅磡／香港"/>
+          <attvalue for="na3" value="家屬"/>
+          <attvalue for="na4" value="T03D10"/>
+          <attvalue for="na5" value="L43–47、L87"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="兒子已婚在紅磡工作；陳伯之弟已搬到香港。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D10_06" label="懂看通勝的人">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="龍井頭"/>
+          <attvalue for="na3" value="宗教職人"/>
+          <attvalue for="na4" value="T03D10"/>
+          <attvalue for="na5" value="L237–239"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="為農曆二月到侯王廟作福擇吉日，村民一同去作福。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="per_T03D10_07" label="祖先神位牌（未具名）">
+        <attvalues>
+          <attvalue for="na0" value="person_title"/>
+          <attvalue for="na1" value="—"/>
+          <attvalue for="na2" value="龍井頭"/>
+          <attvalue for="na3" value="神位（字不清）"/>
+          <attvalue for="na4" value="T03D10"/>
+          <attvalue for="na5" value="L167–183"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na11" value="曾祖考陳公諱[?]、曾祖妣陳門[?]氏、祖考、祖妣、父考、父妣。"/>
+        </attvalues>
+        <viz:color r="116" g="156" b="149"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="fie_028" label="江佩儷">
+        <attvalues>
+          <attvalue for="na0" value="fieldwork"/>
+          <attvalue for="na3" value="訪問員／記錄者"/>
+          <attvalue for="na5" value="T03D02 L269；T03D10 L1、41、80"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na10" value="0"/>
+        </attvalues>
+        <viz:color r="61" g="113" b="140"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="dat_029" label="文字分割檔 T03D02–T03D10">
+        <attvalues>
+          <attvalue for="na0" value="dataset"/>
+        </attvalues>
+        <viz:color r="120" g="120" b="120"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="fie_030" label="黃世圻">
+        <attvalues>
+          <attvalue for="na0" value="fieldwork"/>
+          <attvalue for="na3" value="訪問員／頁首日期標記"/>
+          <attvalue for="na5" value="T03D02 L9、455"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na10" value="0"/>
+        </attvalues>
+        <viz:color r="61" g="113" b="140"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="fie_031" label="顏孔昭">
+        <attvalues>
+          <attvalue for="na0" value="fieldwork"/>
+          <attvalue for="na3" value="訪問員／攝影者／後記作者"/>
+          <attvalue for="na5" value="T03D08 L217、447、545"/>
+          <attvalue for="na6" value="txt+photo"/>
+          <attvalue for="na10" value="34"/>
+        </attvalues>
+        <viz:color r="61" g="113" b="140"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="fie_032" label="黎振翔">
+        <attvalues>
+          <attvalue for="na0" value="fieldwork"/>
+          <attvalue for="na3" value="訪問員／攝影者"/>
+          <attvalue for="na5" value="T03D08 L217、447、499"/>
+          <attvalue for="na6" value="txt+photo"/>
+          <attvalue for="na10" value="6"/>
+        </attvalues>
+        <viz:color r="61" g="113" b="140"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="fie_033" label="張振江">
+        <attvalues>
+          <attvalue for="na0" value="fieldwork"/>
+          <attvalue for="na3" value="訪問員／攝影者"/>
+          <attvalue for="na5" value="T03D08 L217"/>
+          <attvalue for="na6" value="txt+photo"/>
+          <attvalue for="na10" value="120"/>
+        </attvalues>
+        <viz:color r="61" g="113" b="140"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="fie_034" label="鄧聰">
+        <attvalues>
+          <attvalue for="na0" value="fieldwork"/>
+          <attvalue for="na3" value="香港中文大學考古隊／僱主"/>
+          <attvalue for="na5" value="T03D08 L23、259–265"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na10" value="0"/>
+        </attvalues>
+        <viz:color r="61" g="113" b="140"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="fie_035" label="訪問員 [字不清]">
+        <attvalues>
+          <attvalue for="na0" value="fieldwork"/>
+          <attvalue for="na3" value="訪問員"/>
+          <attvalue for="na5" value="T03D04 L3、37、112、195、324"/>
+          <attvalue for="na6" value="txt"/>
+          <attvalue for="na10" value="0"/>
+        </attvalues>
+        <viz:color r="61" g="113" b="140"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="fie_036" label="陳曼霞">
+        <attvalues>
+          <attvalue for="na0" value="fieldwork"/>
+          <attvalue for="na3" value="攝影者（只見於相片資料）"/>
+          <attvalue for="na6" value="photo"/>
+          <attvalue for="na10" value="17"/>
+          <attvalue for="na11" value="7 份文字檔完全沒有此人；不可配文字檔行號"/>
+        </attvalues>
+        <viz:color r="61" g="113" b="140"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="dat_037" label="田野照片 B01–B25（ph 欄位）">
+        <attvalues>
+          <attvalue for="na0" value="dataset"/>
+        </attvalues>
+        <viz:color r="120" g="120" b="120"/>
+        <viz:size value="13"/>
+      </node>
+      <node id="fie_038" label="陳一峯">
+        <attvalues>
+          <attvalue for="na0" value="fieldwork"/>
+          <attvalue for="na3" value="攝影者（只見於相片資料）"/>
+          <attvalue for="na6" value="photo"/>
+          <attvalue for="na10" value="16"/>
+          <attvalue for="na11" value="7 份文字檔完全沒有此人；不可配文字檔行號"/>
+        </attvalues>
+        <viz:color r="61" g="113" b="140"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="fie_039" label="吳翠碧">
+        <attvalues>
+          <attvalue for="na0" value="fieldwork"/>
+          <attvalue for="na3" value="攝影者（只見於相片資料）"/>
+          <attvalue for="na6" value="photo"/>
+          <attvalue for="na10" value="1"/>
+          <attvalue for="na11" value="7 份文字檔完全沒有此人；不可配文字檔行號"/>
+        </attvalues>
+        <viz:color r="61" g="113" b="140"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="top_040" label="對東涌／新市鎮發展的看法">
+        <attvalues>
+          <attvalue for="na0" value="topic"/>
+          <attvalue for="na9" value="7 份皆有收錄（4 直接、3 間接）"/>
+          <attvalue for="na11" value="T03D02／D03／D04／D08 直接評論機場、拆遷、東涌路擴闊與青馬大橋；T03D06／D09／D10 以收地、人口外流、赤鱲角工程間接側寫。"/>
+        </attvalues>
+        <viz:color r="152" g="108" b="152"/>
+        <viz:size value="22"/>
+      </node>
+      <node id="top_041" label="婚姻">
+        <attvalues>
+          <attvalue for="na0" value="topic"/>
+          <attvalue for="na9" value="7 份皆有收錄"/>
+          <attvalue for="na11" value="媒人介紹、同姓／同村不婚、表親婚姻、招贅、18–24 歲結婚、婚後遷出市區；婚入婦女的原居地本身就是跨村落／跨地域連結。"/>
+        </attvalues>
+        <viz:color r="152" g="108" b="152"/>
+        <viz:size value="22"/>
+      </node>
+      <node id="top_042" label="家族傳承">
+        <attvalues>
+          <attvalue for="na0" value="topic"/>
+          <attvalue for="na9" value="7 份皆有收錄（D09 較弱）"/>
+          <attvalue for="na11" value="分家由村長主持並讓全村知道、長子多分田並供奉祖先、女兒無權分祖業、字輩、過繼、族譜、祭祖（清明／重陽）、祠堂與眾屋、「屋企人」邊界。"/>
+        </attvalues>
+        <viz:color r="152" g="108" b="152"/>
+        <viz:size value="22"/>
+      </node>
+      <node id="top_043" label="宗教信仰發展">
+        <attvalues>
+          <attvalue for="na0" value="topic"/>
+          <attvalue for="na9" value="7 份皆有收錄，份量最重"/>
+          <attvalue for="na11" value="侯王廟與侯王寶誕、神功戲、大王爺／伯公（每村皆有）、村口神位與石敢當、三村聯合公所、祖先神位、避邪與法術、觀音平安橋、每日上香。宗教是把不同村落連起來最強的一條線。"/>
+        </attvalues>
+        <viz:color r="152" g="108" b="152"/>
+        <viz:size value="22"/>
+      </node>
+      <node id="ins_044" label="東涌鄉事委員會">
+        <attvalues>
+          <attvalue for="na0" value="institution"/>
+          <attvalue for="na11" value="主席莊朱才（石門甲）／副主席黃結林（黃家圍・龍井頭）／秘書羅際群（石榴埔）／總務羅錦輝（石榴埔）"/>
+        </attvalues>
+        <viz:color r="138" g="90" b="60"/>
+        <viz:size value="16"/>
+      </node>
+      <node id="ins_045" label="新界鄉議局">
+        <attvalues>
+          <attvalue for="na0" value="institution"/>
+        </attvalues>
+        <viz:color r="138" g="90" b="60"/>
+        <viz:size value="16"/>
+      </node>
+      <node id="ins_046" label="大澳鄉事委員會">
+        <attvalues>
+          <attvalue for="na0" value="institution"/>
+        </attvalues>
+        <viz:color r="138" g="90" b="60"/>
+        <viz:size value="16"/>
+      </node>
+      <node id="vil_047" label="東涌">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="ins_048" label="分家／村長見證">
+        <attvalues>
+          <attvalue for="na0" value="institution"/>
+        </attvalues>
+        <viz:color r="138" g="90" b="60"/>
+        <viz:size value="16"/>
+      </node>
+      <node id="ins_049" label="三村聯合公所">
+        <attvalues>
+          <attvalue for="na0" value="institution"/>
+        </attvalues>
+        <viz:color r="138" g="90" b="60"/>
+        <viz:size value="16"/>
+      </node>
+      <node id="dei_050" label="侯王廟">
+        <attvalues>
+          <attvalue for="na0" value="deity_site"/>
+        </attvalues>
+        <viz:color r="176" g="74" b="62"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="dei_051" label="大王爺">
+        <attvalues>
+          <attvalue for="na0" value="deity_site"/>
+        </attvalues>
+        <viz:color r="176" g="74" b="62"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="dei_052" label="伯公">
+        <attvalues>
+          <attvalue for="na0" value="deity_site"/>
+        </attvalues>
+        <viz:color r="176" g="74" b="62"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="dei_053" label="大王伯公">
+        <attvalues>
+          <attvalue for="na0" value="deity_site"/>
+        </attvalues>
+        <viz:color r="176" g="74" b="62"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="dei_054" label="侯王誕／侯王寶誕">
+        <attvalues>
+          <attvalue for="na0" value="deity_site"/>
+        </attvalues>
+        <viz:color r="176" g="74" b="62"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="dei_055" label="神功戲">
+        <attvalues>
+          <attvalue for="na0" value="deity_site"/>
+        </attvalues>
+        <viz:color r="176" g="74" b="62"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="dei_056" label="祖先神位／太公屋">
+        <attvalues>
+          <attvalue for="na0" value="deity_site"/>
+        </attvalues>
+        <viz:color r="176" g="74" b="62"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="ins_057" label="裕慶堂花炮會">
+        <attvalues>
+          <attvalue for="na0" value="institution"/>
+        </attvalues>
+        <viz:color r="138" g="90" b="60"/>
+        <viz:size value="16"/>
+      </node>
+      <node id="ins_058" label="同義堂炮會">
+        <attvalues>
+          <attvalue for="na0" value="institution"/>
+        </attvalues>
+        <viz:color r="138" g="90" b="60"/>
+        <viz:size value="16"/>
+      </node>
+      <node id="dei_059" label="玄壇古廟">
+        <attvalues>
+          <attvalue for="na0" value="deity_site"/>
+        </attvalues>
+        <viz:color r="176" g="74" b="62"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="dei_060" label="鍾武官">
+        <attvalues>
+          <attvalue for="na0" value="deity_site"/>
+        </attvalues>
+        <viz:color r="176" g="74" b="62"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="vil_061" label="水口">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="大嶼山其他"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="vil_062" label="馬灣涌村">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="vil_063" label="赤鱲角">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="大嶼山其他"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="vil_064" label="古堡">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="bus_065" label="電燈公司">
+        <attvalues>
+          <attvalue for="na0" value="business"/>
+        </attvalues>
+        <viz:color r="104" g="116" b="84"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="ins_066" label="政府／發展工程">
+        <attvalues>
+          <attvalue for="na0" value="institution"/>
+        </attvalues>
+        <viz:color r="138" g="90" b="60"/>
+        <viz:size value="16"/>
+      </node>
+      <node id="dei_067" label="寶蓮寺">
+        <attvalues>
+          <attvalue for="na0" value="deity_site"/>
+          <attvalue for="na7" value="大嶼山其他"/>
+        </attvalues>
+        <viz:color r="176" g="74" b="62"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="dei_068" label="羅豫章祠">
+        <attvalues>
+          <attvalue for="na0" value="deity_site"/>
+        </attvalues>
+        <viz:color r="176" g="74" b="62"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="vil_069" label="牛坳村">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="vil_070" label="塘福水口">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="大嶼山其他"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="vil_071" label="石榴灣">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="大嶼山其他"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="vil_072" label="沙螺灣">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="大嶼山其他"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="bus_073" label="東昇樓">
+        <attvalues>
+          <attvalue for="na0" value="business"/>
+        </attvalues>
+        <viz:color r="104" g="116" b="84"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="vil_074" label="南峯村">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="東涌各村"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="bus_075" label="聯和號士多">
+        <attvalues>
+          <attvalue for="na0" value="business"/>
+        </attvalues>
+        <viz:color r="104" g="116" b="84"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="bus_076" label="福記號">
+        <attvalues>
+          <attvalue for="na0" value="business"/>
+        </attvalues>
+        <viz:color r="104" g="116" b="84"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="bus_077" label="下嶺皮餐廳">
+        <attvalues>
+          <attvalue for="na0" value="business"/>
+        </attvalues>
+        <viz:color r="104" g="116" b="84"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="bus_078" label="錦華士多">
+        <attvalues>
+          <attvalue for="na0" value="business"/>
+        </attvalues>
+        <viz:color r="104" g="116" b="84"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="bus_079" label="香港中文大學考古隊">
+        <attvalues>
+          <attvalue for="na0" value="business"/>
+        </attvalues>
+        <viz:color r="104" g="116" b="84"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="bus_080" label="旺角花墟">
+        <attvalues>
+          <attvalue for="na0" value="business"/>
+        </attvalues>
+        <viz:color r="104" g="116" b="84"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="vil_081" label="旺角">
+        <attvalues>
+          <attvalue for="na0" value="village"/>
+          <attvalue for="na7" value="香港市區"/>
+        </attvalues>
+        <viz:color r="191" g="123" b="63"/>
+        <viz:size value="19"/>
+      </node>
+      <node id="bus_082" label="東涌官立小學">
+        <attvalues>
+          <attvalue for="na0" value="business"/>
+        </attvalues>
+        <viz:color r="104" g="116" b="84"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="ins_083" label="村公所">
+        <attvalues>
+          <attvalue for="na0" value="institution"/>
+        </attvalues>
+        <viz:color r="138" g="90" b="60"/>
+        <viz:size value="16"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="0" source="per_T03D02_01" target="rep_001" label="見於 T03D02 · L1–7" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D02 L1–7"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="1" source="per_T03D02_01" target="vil_002" label="居於／屬村：受訪者／清潔工" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D02 L1–7"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="2" source="per_T03D02_02" target="rep_001" label="見於 T03D02 · L270–451" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D02 L270–451"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="3" source="per_T03D02_02" target="vil_002" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D02 L270–451"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="4" source="per_T03D02_03" target="rep_001" label="見於 T03D02 · L455–669" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D02 L455–669"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="5" source="per_T03D02_03" target="vil_002" label="居於／屬村：村代表／1968 年起任村長" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D02 L455–669"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="6" source="per_T03D02_04" target="rep_001" label="見於 T03D02 · L62–266" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D02 L62–266"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="7" source="per_T03D02_04" target="vil_003" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D02 L62–266"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="8" source="per_T03D02_05" target="rep_001" label="見於 T03D02 · L13–77" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D02 L13–77"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="9" source="per_T03D02_06" target="rep_001" label="見於 T03D02 · L17、L46–58" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D02 L17、L46–58"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="10" source="per_T03D02_06" target="vil_004" label="居於／屬村：受訪者／李老太孫女" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D02 L17、L46–58"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="11" source="per_T03D02_07" target="rep_001" label="見於 T03D02 · L178–179" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D02 L178–179"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="12" source="per_T03D02_08" target="rep_001" label="見於 T03D02 · L184–186" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D02 L184–186"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="13" source="per_T03D02_09" target="rep_001" label="見於 T03D02 · L201–202" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D02 L201–202"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="14" source="per_T03D02_09" target="vil_005" label="居於／屬村：店主／過繼" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D02 L201–202"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="15" source="per_T03D02_10" target="rep_001" label="見於 T03D02 · L583–601" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D02 L583–601"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="16" source="per_T03D02_11" target="rep_001" label="見於 T03D02 · L66–88、L206–217" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D02 L66–88、L206–217"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="17" source="per_T03D02_11" target="vil_004" label="居於／屬村：家屬" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D02 L66–88、L206–217"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="18" source="per_T03D03_01" target="rep_006" label="見於 T03D03 · L1–41" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L1–41"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="19" source="per_T03D03_01" target="vil_007" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D03 L1–41"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="20" source="per_T03D03_02" target="rep_006" label="見於 T03D03 · L9–17" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L9–17"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="21" source="per_T03D03_03" target="rep_006" label="見於 T03D03 · L43–99" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L43–99"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="22" source="per_T03D03_03" target="vil_007" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D03 L43–99"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="23" source="per_T03D03_04" target="rep_006" label="見於 T03D03 · L138–183" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L138–183"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="24" source="per_T03D03_04" target="vil_007" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D03 L138–183"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="25" source="per_T03D03_05" target="rep_006" label="見於 T03D03 · L215–284" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L215–284"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="26" source="per_T03D03_05" target="vil_008" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D03 L215–284"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="27" source="per_T03D03_06" target="rep_006" label="見於 T03D03 · L218–219" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L218–219"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="28" source="per_T03D03_07" target="rep_006" label="見於 T03D03 · L225" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L225"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="29" source="per_T03D03_07" target="vil_009" label="居於／屬村：家屬（養女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D03 L225"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="30" source="per_T03D03_08" target="rep_006" label="見於 T03D03 · L102–135" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L102–135"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="31" source="per_T03D03_08" target="vil_007" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D03 L102–135"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="32" source="per_T03D03_09" target="rep_006" label="見於 T03D03 · L105" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L105"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="33" source="per_T03D03_09" target="vil_010" label="居於／屬村：家屬" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D03 L105"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="34" source="per_T03D03_10" target="rep_006" label="見於 T03D03 · L286–334" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L286–334"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="35" source="per_T03D03_10" target="vil_011" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D03 L286–334"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="36" source="per_T03D03_11" target="rep_006" label="見於 T03D03 · L114–115" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L114–115"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="37" source="per_T03D03_12" target="rep_006" label="見於 T03D03 · L185–213" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L185–213"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="38" source="per_T03D03_13" target="rep_006" label="見於 T03D03 · L174–176" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L174–176"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="39" source="per_T03D03_14" target="rep_006" label="見於 T03D03 · L133" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L133"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="40" source="per_T03D03_15" target="rep_006" label="見於 T03D03 · L10–17、L44–45、L191–194、L217、L286–292" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D03 L10–17、L44–45、L191–194、L217、L286–292"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="41" source="per_T03D03_15" target="vil_011" label="居於／屬村：家屬" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D03 L10–17、L44–45、L191–194、L217、L286–292"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="42" source="per_T03D04_01" target="rep_012" label="見於 T03D04 · L58–108" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L58–108"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="43" source="per_T03D04_01" target="vil_013" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D04 L58–108"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="44" source="per_T03D04_02" target="rep_012" label="見於 T03D04 · L194–203" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L194–203"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="45" source="per_T03D04_02" target="vil_013" label="居於／屬村：神位主人" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D04 L194–203"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="46" source="per_T03D04_03" target="rep_012" label="見於 T03D04 · L206–319" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L206–319"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="47" source="per_T03D04_03" target="vil_013" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D04 L206–319"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="48" source="per_T03D04_04" target="rep_012" label="見於 T03D04 · L322–478" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L322–478"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="49" source="per_T03D04_04" target="vil_014" label="居於／屬村：兩村村長／鄉事委員會副主席" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D04 L322–478"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="50" source="per_T03D04_05" target="rep_012" label="見於 T03D04 · L479–500" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L479–500"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="51" source="per_T03D04_05" target="vil_009" label="居於／屬村：受訪者／地產經紀" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D04 L479–500"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="52" source="per_T03D04_06" target="rep_012" label="見於 T03D04 · L491–501" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L491–501"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="53" source="per_T03D04_07" target="rep_012" label="見於 T03D04 · L492" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L492"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="54" source="per_T03D04_08" target="rep_012" label="見於 T03D04 · L363–366" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L363–366"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="55" source="per_T03D04_09" target="rep_012" label="見於 T03D04 · L21–33" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L21–33"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="56" source="per_T03D04_09" target="vil_013" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D04 L21–33"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="57" source="per_T03D04_10" target="rep_012" label="見於 T03D04 · L39–55" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L39–55"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="58" source="per_T03D04_10" target="vil_013" label="居於／屬村：受訪者／校工" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D04 L39–55"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="59" source="per_T03D04_11" target="rep_012" label="見於 T03D04 · L115–171" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L115–171"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="60" source="per_T03D04_11" target="vil_013" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D04 L115–171"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="61" source="per_T03D04_12" target="rep_012" label="見於 T03D04 · L174–191" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L174–191"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="62" source="per_T03D04_12" target="vil_011" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D04 L174–191"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="63" source="per_T03D04_13" target="rep_012" label="見於 T03D04 · L505–529" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L505–529"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="64" source="per_T03D04_13" target="vil_013" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D04 L505–529"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="65" source="per_T03D04_14" target="rep_012" label="見於 T03D04 · L352–354" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L352–354"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="66" source="per_T03D04_15" target="rep_012" label="見於 T03D04 · L301–319" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L301–319"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="67" source="per_T03D04_15" target="vil_013" label="居於／屬村：家屬" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D04 L301–319"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="68" source="per_T03D04_16" target="rep_012" label="見於 T03D04 · L108" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D04 L108"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="69" source="per_T03D04_16" target="vil_013" label="居於／屬村：宗教職人" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D04 L108"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="70" source="per_T03D06_01" target="rep_015" label="見於 T03D06 · L1–9" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L1–9"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="71" source="per_T03D06_01" target="vil_016" label="居於／屬村：受訪者／曾任鄉事委員會秘書" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D06 L1–9"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="72" source="per_T03D06_02" target="rep_015" label="見於 T03D06 · L3–4" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L3–4"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="73" source="per_T03D06_03" target="rep_015" label="見於 T03D06 · L61–107" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L61–107"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="74" source="per_T03D06_03" target="vil_016" label="居於／屬村：村長／鄉事委員會總務／鄉議局議員" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D06 L61–107"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="75" source="per_T03D06_04" target="rep_015" label="見於 T03D06 · L65" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L65"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="76" source="per_T03D06_05" target="rep_015" label="見於 T03D06 · L18–20、L97" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L18–20、L97"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="77" source="per_T03D06_05" target="vil_016" label="居於／屬村：太公／眾屋（祠堂）名" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D06 L18–20、L97"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="78" source="per_T03D06_06" target="rep_015" label="見於 T03D06 · L149–171" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L149–171"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="79" source="per_T03D06_06" target="vil_016" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D06 L149–171"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="80" source="per_T03D06_07" target="rep_015" label="見於 T03D06 · L147" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L147"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="81" source="per_T03D06_07" target="vil_016" label="居於／屬村：渡假屋屋主" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D06 L147"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="82" source="per_T03D06_08" target="rep_015" label="見於 T03D06 · L187" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L187"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="83" source="per_T03D06_08" target="vil_016" label="居於／屬村：郭婆婆兒子的「字」" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D06 L187"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="84" source="per_T03D06_09" target="rep_015" label="見於 T03D06 · L11–25" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L11–25"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="85" source="per_T03D06_09" target="vil_017" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D06 L11–25"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="86" source="per_T03D06_10" target="rep_015" label="見於 T03D06 · L27–47" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L27–47"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="87" source="per_T03D06_11" target="rep_015" label="見於 T03D06 · L51–57" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L51–57"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="88" source="per_T03D06_12" target="rep_015" label="見於 T03D06 · L109–143" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L109–143"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="89" source="per_T03D06_13" target="rep_015" label="見於 T03D06 · L177–190" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L177–190"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="90" source="per_T03D06_13" target="vil_018" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D06 L177–190"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="91" source="per_T03D06_14" target="rep_015" label="見於 T03D06 · L192–201" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L192–201"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="92" source="per_T03D06_15" target="rep_015" label="見於 T03D06 · L85–87" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L85–87"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="93" source="per_T03D06_16" target="rep_015" label="見於 T03D06 · L107" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D06 L107"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="94" source="per_T03D08_01" target="rep_019" label="見於 T03D08 · L1、L303、L353–445" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L1、L303、L353–445"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="95" source="per_T03D08_01" target="vil_020" label="居於／屬村：村代表／村長" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L1、L303、L353–445"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="96" source="per_T03D08_02" target="rep_019" label="見於 T03D08 · L7、L21–23、L251、L305、L349" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L7、L21–23、L251、L305、L349"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="97" source="per_T03D08_02" target="vil_020" label="居於／屬村：受訪者／莫樹齡妻" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L7、L21–23、L251、L305、L349"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="98" source="per_T03D08_03" target="rep_019" label="見於 T03D08 · L29、L111–119、L169–171、L357、L393" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L29、L111–119、L169–171、L357、L393"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="99" source="per_T03D08_03" target="vil_020" label="居於／屬村：莫樹齡堂兄（1991.12.30 去世）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L29、L111–119、L169–171、L357、L393"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="100" source="per_T03D08_04" target="rep_019" label="見於 T03D08 · L41–57" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L41–57"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="101" source="per_T03D08_04" target="vil_020" label="居於／屬村：始祖三房中最小的兒子" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L41–57"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="102" source="per_T03D08_05" target="rep_019" label="見於 T03D08 · L261、L359、L371" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L261、L359、L371"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="103" source="per_T03D08_06" target="rep_019" label="見於 T03D08 · L31–33" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L31–33"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="104" source="per_T03D08_06" target="vil_020" label="居於／屬村：族人（25／23 人戶）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L31–33"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="105" source="per_T03D08_07" target="rep_019" label="見於 T03D08 · L307、L333" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L307、L333"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="106" source="per_T03D08_07" target="vil_009" label="居於／屬村：家屬（大女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L307、L333"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="107" source="per_T03D08_08" target="rep_019" label="見於 T03D08 · L309–311" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L309–311"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="108" source="per_T03D08_08" target="vil_009" label="居於／屬村：家屬（莫麗雲子女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L309–311"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="109" source="per_T03D08_09" target="rep_019" label="見於 T03D08 · L313、L335" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L313、L335"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="110" source="per_T03D08_09" target="vil_020" label="居於／屬村：家屬（二子）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L313、L335"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="111" source="per_T03D08_10" target="rep_019" label="見於 T03D08 · L315、L337" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L315、L337"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="112" source="per_T03D08_10" target="vil_021" label="居於／屬村：家屬（三女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L315、L337"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="113" source="per_T03D08_11" target="rep_019" label="見於 T03D08 · L317、L515–517" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L317、L515–517"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="114" source="per_T03D08_11" target="vil_021" label="居於／屬村：家屬（莫麗歡子女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L317、L515–517"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="115" source="per_T03D08_12" target="rep_019" label="見於 T03D08 · L319、L339" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L319、L339"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="116" source="per_T03D08_12" target="vil_022" label="居於／屬村：家屬（四女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L319、L339"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="117" source="per_T03D08_13" target="rep_019" label="見於 T03D08 · L321、L341" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L321、L341"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="118" source="per_T03D08_13" target="vil_022" label="居於／屬村：家屬（五女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L321、L341"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="119" source="per_T03D08_14" target="rep_019" label="見於 T03D08 · L323、L343" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L323、L343"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="120" source="per_T03D08_14" target="vil_022" label="居於／屬村：家屬（六子）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L323、L343"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="121" source="per_T03D08_15" target="rep_019" label="見於 T03D08 · L221、L325、L345" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L221、L325、L345"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="122" source="per_T03D08_15" target="vil_020" label="居於／屬村：家屬（七子）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L221、L325、L345"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="123" source="per_T03D08_16" target="rep_019" label="見於 T03D08 · L327、L347" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L327、L347"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="124" source="per_T03D08_16" target="vil_020" label="居於／屬村：家屬（八子）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L327、L347"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="125" source="per_T03D08_17" target="rep_019" label="見於 T03D08 · L603–613" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L603–613"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="126" source="per_T03D08_17" target="vil_020" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L603–613"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="127" source="per_T03D08_18" target="rep_019" label="見於 T03D08 · L575–589" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L575–589"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="128" source="per_T03D08_18" target="vil_020" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L575–589"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="129" source="per_T03D08_19" target="rep_019" label="見於 T03D08 · L593、L599" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L593、L599"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="130" source="per_T03D08_19" target="vil_020" label="居於／屬村：受訪者／看屋" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L593、L599"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="131" source="per_T03D08_20" target="rep_019" label="見於 T03D08 · L463–491" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L463–491"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="132" source="per_T03D08_20" target="vil_021" label="居於／屬村：家屬" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D08 L463–491"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="133" source="per_T03D08_21" target="rep_019" label="見於 T03D08 · L253–257" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D08 L253–257"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="134" source="per_T03D09_01" target="rep_023" label="見於 T03D09 · L42–53" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D09 L42–53"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="135" source="per_T03D09_01" target="vil_024" label="居於／屬村：東涌鄉事委員會主席 20 多年" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D09 L42–53"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="136" source="per_T03D09_02" target="rep_023" label="見於 T03D09 · L57–74" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D09 L57–74"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="137" source="per_T03D09_02" target="vil_024" label="居於／屬村：莊村長次子／受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D09 L57–74"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="138" source="per_T03D09_03" target="rep_023" label="見於 T03D09 · L62–63" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D09 L62–63"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="139" source="per_T03D09_04" target="rep_023" label="見於 T03D09 · L3–33" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D09 L3–33"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="140" source="per_T03D09_05" target="rep_023" label="見於 T03D09 · L30–33" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D09 L30–33"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="141" source="per_T03D09_06" target="rep_023" label="見於 T03D09 · L64" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D09 L64"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="142" source="per_T03D09_07" target="rep_023" label="見於 T03D09 · L26–28" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D09 L26–28"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="143" source="per_T03D09_07" target="vil_025" label="居於／屬村：婚出例子" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D09 L26–28"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="144" source="per_T03D09_08" target="rep_023" label="見於 T03D09 · L35–36" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D09 L35–36"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="145" source="per_T03D09_08" target="vil_026" label="居於／屬村：婚姻＋移民回流" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D09 L35–36"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="146" source="per_T03D10_02" target="rep_027" label="見於 T03D10 · L43–66" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D10 L43–66"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="147" source="per_T03D10_02" target="vil_014" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D10 L43–66"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="148" source="per_T03D10_03" target="rep_027" label="見於 T03D10 · L82–247" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D10 L82–247"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="149" source="per_T03D10_03" target="vil_014" label="居於／屬村：受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D10 L82–247"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="150" source="per_T03D10_04" target="rep_027" label="見於 T03D10 · L70–78" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D10 L70–78"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="151" source="per_T03D10_04" target="vil_014" label="居於／屬村：未訪問" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D10 L70–78"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="152" source="per_T03D10_05" target="rep_027" label="見於 T03D10 · L43–47、L87" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D10 L43–47、L87"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="153" source="per_T03D10_05" target="vil_011" label="居於／屬村：家屬" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D10 L43–47、L87"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="154" source="per_T03D10_06" target="rep_027" label="見於 T03D10 · L237–239" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D10 L237–239"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="155" source="per_T03D10_06" target="vil_014" label="居於／屬村：宗教職人" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D10 L237–239"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="156" source="per_T03D10_07" target="rep_027" label="見於 T03D10 · L167–183" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="出處"/>
+          <attvalue for="ea1" value="T03D10 L167–183"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="157" source="per_T03D10_07" target="vil_014" label="居於／屬村：神位（字不清）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="隸屬／居住"/>
+          <attvalue for="ea1" value="T03D10 L167–183"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="158" source="fie_028" target="dat_029" label="訪問員／記錄者：T03D02 L269；T03D10 L1、41、80" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="T03D02 L269；T03D10 L1、41、80"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="159" source="fie_030" target="dat_029" label="訪問員／頁首日期標記：T03D02 L9、455" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="T03D02 L9、455"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="160" source="fie_031" target="dat_029" label="訪問員／攝影者／後記作者：T03D08 L217、447、545" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="T03D08 L217、447、545"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="161" source="fie_032" target="dat_029" label="訪問員／攝影者：T03D08 L217、447、499" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="T03D08 L217、447、499"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="162" source="fie_033" target="dat_029" label="訪問員／攝影者：T03D08 L217" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="T03D08 L217"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="163" source="fie_034" target="dat_029" label="香港中文大學考古隊／僱主：T03D08 L23、259–265" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="T03D08 L23、259–265"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="164" source="fie_035" target="dat_029" label="訪問員：T03D04 L3、37、112、195、324" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="T03D04 L3、37、112、195、324"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="165" source="fie_036" target="dat_037" label="攝影 17 張（僅相片資料）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="photoPointsData.js ph"/>
+        </attvalues>
+      </edge>
+      <edge id="166" source="fie_038" target="dat_037" label="攝影 16 張（僅相片資料）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="photoPointsData.js ph"/>
+        </attvalues>
+      </edge>
+      <edge id="167" source="fie_039" target="dat_037" label="攝影 1 張（僅相片資料）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="photoPointsData.js ph"/>
+        </attvalues>
+      </edge>
+      <edge id="168" source="fie_028" target="rep_001" label="訪問／記錄：T03D02" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+        </attvalues>
+      </edge>
+      <edge id="169" source="fie_028" target="rep_027" label="訪問／記錄：T03D10" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+        </attvalues>
+      </edge>
+      <edge id="170" source="fie_030" target="rep_001" label="訪問／記錄：T03D02" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+        </attvalues>
+      </edge>
+      <edge id="171" source="fie_031" target="rep_019" label="訪問／記錄：T03D08" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+        </attvalues>
+      </edge>
+      <edge id="172" source="fie_032" target="rep_019" label="訪問／記錄：T03D08" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+        </attvalues>
+      </edge>
+      <edge id="173" source="fie_033" target="rep_019" label="訪問／記錄：T03D08" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+        </attvalues>
+      </edge>
+      <edge id="174" source="fie_035" target="rep_012" label="訪問／記錄：T03D04" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+        </attvalues>
+      </edge>
+      <edge id="175" source="fie_031" target="per_T03D08_01" label="22.2.92 到莫家訪問" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="T03D08 L217"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="176" source="fie_032" target="per_T03D08_01" label="7.3.92 再到莫家" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="T03D08 L447"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="177" source="fie_033" target="per_T03D08_01" label="22.2.92 上午到訪" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="T03D08 L217"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="178" source="fie_034" target="per_T03D08_02" label="僱主／受僱泥工（日薪 200→250）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="調查關係"/>
+          <attvalue for="ea1" value="T03D08 L21–23、L259–265"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="179" source="rep_001" target="top_040" label="直接：對東涌／新市鎮發展的看法" weight="3" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（4 直接、3 間接）"/>
+          <attvalue for="ea3" value="起機場後「這裡會變成城市…不好，因為不清靜」；另有人贊成建新機場。"/>
+        </attvalues>
+      </edge>
+      <edge id="180" source="rep_006" target="top_040" label="直接：對東涌／新市鎮發展的看法" weight="3" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（4 直接、3 間接）"/>
+          <attvalue for="ea3" value="「東涌要拆…自己不會搬離東涌」；賠償辦法收一幢地賠一幢三層樓宇。"/>
+        </attvalues>
+      </edge>
+      <edge id="181" source="rep_012" target="top_040" label="直接：對東涌／新市鎮發展的看法" weight="3" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（4 直接、3 間接）"/>
+          <attvalue for="ea3" value="東涌道以外近海地段將發展、需搬遷，村長憂污染破壞寧靜。"/>
+        </attvalues>
+      </edge>
+      <edge id="182" source="rep_015" target="top_040" label="間接：對東涌／新市鎮發展的看法" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（4 直接、3 間接）"/>
+          <attvalue for="ea3" value="申請恢復東涌航線；60 年代被要求清拆屋；戶數由 31 減至 22 戶。"/>
+        </attvalues>
+      </edge>
+      <edge id="183" source="rep_019" target="top_040" label="直接：對東涌／新市鎮發展的看法" weight="3" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（4 直接、3 間接）"/>
+          <attvalue for="ea3" value="青馬大橋投標、東涌路擴闊、環大嶼山道路網。"/>
+        </attvalues>
+      </edge>
+      <edge id="184" source="rep_023" target="top_040" label="間接：對東涌／新市鎮發展的看法" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（4 直接、3 間接）"/>
+          <attvalue for="ea3" value="年輕一輩往島外找工作；東涌平時僅千多人。"/>
+        </attvalues>
+      </edge>
+      <edge id="185" source="rep_027" target="top_040" label="間接：對東涌／新市鎮發展的看法" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（4 直接、3 間接）"/>
+          <attvalue for="ea3" value="赤鱲角工程致祖先墓找不到；設水管動土。"/>
+        </attvalues>
+      </edge>
+      <edge id="186" source="rep_001" target="top_041" label="最詳：婚姻" weight="3" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄"/>
+          <attvalue for="ea3" value="媒人多數是東涌人、婚前不見面；「以前沒有離婚這回事」；入贅通則。"/>
+        </attvalues>
+      </edge>
+      <edge id="187" source="rep_006" target="top_041" label="有：婚姻" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄"/>
+          <attvalue for="ea3" value="孔太 61 歲經媒人由香港嫁入；結婚要經大王爺座鎮的大路以求保佑。"/>
+        </attvalues>
+      </edge>
+      <edge id="188" source="rep_012" target="top_041" label="有：婚姻" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄"/>
+          <attvalue for="ea3" value="舊時結婚無證書、老人補註冊需人證；牛凹村招贅婚個案。"/>
+        </attvalues>
+      </edge>
+      <edge id="189" source="rep_015" target="top_041" label="有：婚姻" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄"/>
+          <attvalue for="ea3" value="李婆婆從石門甲嫁過來、郭婆婆從白芒嫁過來。"/>
+        </attvalues>
+      </edge>
+      <edge id="190" source="rep_019" target="top_041" label="最詳：婚姻" weight="3" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄"/>
+          <attvalue for="ea3" value="同姓不婚、締婚必有媒人；莫羅玉妹為較疏的表親婚姻、坐大紅花轎。"/>
+        </attvalues>
+      </edge>
+      <edge id="191" source="rep_023" target="top_041" label="有：婚姻" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄"/>
+          <attvalue for="ea3" value="青年男女很少村內找對象，婚後搬往市區；莊朱才一女嫁往東昇。"/>
+        </attvalues>
+      </edge>
+      <edge id="192" source="rep_027" target="top_041" label="有：婚姻" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄"/>
+          <attvalue for="ea3" value="陳老太本是下嶺皮人 18 歲嫁入龍井頭；娶新抱安神位要問侯王。"/>
+        </attvalues>
+      </edge>
+      <edge id="193" source="rep_001" target="top_042" label="有：家族傳承" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（D09 較弱）"/>
+          <attvalue for="ea3" value="長子多分兩塊田並供奉太公；村長自己為次子，隔鄰才是太公屋。"/>
+        </attvalues>
+      </edge>
+      <edge id="194" source="rep_006" target="top_042" label="有：家族傳承" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（D09 較弱）"/>
+          <attvalue for="ea3" value="分家平均分配但大兒子多收一份香燈錢；清明同姓一同祭祖。"/>
+        </attvalues>
+      </edge>
+      <edge id="195" source="rep_012" target="top_042" label="最詳：家族傳承" weight="3" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（D09 較弱）"/>
+          <attvalue for="ea3" value="黃結林手抄族譜第十三世至第卅一世；全村姓黃由一太公而來。"/>
+        </attvalues>
+      </edge>
+      <edge id="196" source="rep_015" target="top_042" label="有：家族傳承" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（D09 較弱）"/>
+          <attvalue for="ea3" value="羅豫章眾屋即祠堂；五家同宗每年農曆三月及九月拜山。"/>
+        </attvalues>
+      </edge>
+      <edge id="197" source="rep_019" target="top_042" label="最完整：家族傳承" weight="3" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（D09 較弱）"/>
+          <attvalue for="ea3" value="始祖三子分三房、已傳 23 代；廣／煜／禮字輩；莫樹生過繼繼承。"/>
+        </attvalues>
+      </edge>
+      <edge id="198" source="rep_023" target="top_042" label="弱：家族傳承" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（D09 較弱）"/>
+          <attvalue for="ea3" value="僅村史、雜姓、鄉公所，無分家或族譜細節。"/>
+        </attvalues>
+      </edge>
+      <edge id="199" source="rep_027" target="top_042" label="有：家族傳承" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄（D09 較弱）"/>
+          <attvalue for="ea3" value="以前分家只有兒子可分、女兒未嫁也無權分；龍井頭有族譜但不知誰保管。"/>
+        </attvalues>
+      </edge>
+      <edge id="200" source="rep_001" target="top_043" label="有：宗教信仰發展" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄，份量最重"/>
+          <attvalue for="ea3" value="侯王誕只有投炮和神功戲；廟祝主持問杯；炮會東涌以外的人亦可夾錢。"/>
+        </attvalues>
+      </edge>
+      <edge id="201" source="rep_006" target="top_043" label="有：宗教信仰發展" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄，份量最重"/>
+          <attvalue for="ea3" value="侯王廟大戲收費以人頭計並含已搬出者；每村都有大王爺；天主教徒仍燒金銀衣紙給侯王。"/>
+        </attvalues>
+      </edge>
+      <edge id="202" source="rep_012" target="top_043" label="有：宗教信仰發展" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄，份量最重"/>
+          <attvalue for="ea3" value="黃家圍無廟宇祠堂，通往下嶺皮道上有三村聯合公所；跨村拜龍井頭大王爺。"/>
+        </attvalues>
+      </edge>
+      <edge id="203" source="rep_015" target="top_043" label="有：宗教信仰發展" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄，份量最重"/>
+          <attvalue for="ea3" value="侯王寶誕五日四夜、全村請假回來；炮會擲聖杯由廟祝做；赴石門甲玄壇古廟酬神。"/>
+        </attvalues>
+      </edge>
+      <edge id="204" source="rep_019" target="top_043" label="有：宗教信仰發展" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄，份量最重"/>
+          <attvalue for="ea3" value="裕慶堂花炮會全村參加；伯公誰都可拜、大王爺限本村人拜祭。"/>
+        </attvalues>
+      </edge>
+      <edge id="205" source="rep_023" target="top_043" label="有：宗教信仰發展" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄，份量最重"/>
+          <attvalue for="ea3" value="羅伯家中無神壇仍每年看神功戲拜侯王爺；玄壇古廟鍾武官、路旁侯王爺避邪。"/>
+        </attvalues>
+      </edge>
+      <edge id="206" source="rep_027" target="top_043" label="最詳：宗教信仰發展" weight="3" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題收錄"/>
+          <attvalue for="ea1" value="7 份皆有收錄，份量最重"/>
+          <attvalue for="ea3" value="神位①為電燈公司動土請侯王來坐；龍井頭大王伯公其他村人亦可拜；作福擇吉日。"/>
+        </attvalues>
+      </edge>
+      <edge id="207" source="per_T03D02_03" target="top_040" label="看法：贊成建新機場但認為好壞參半" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D02 L663–667"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="208" source="per_T03D02_04" target="top_040" label="看法：對東涌變遷很感慨；機場後這裡會變成城市、不清靜" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D02 L290–292"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="209" source="per_T03D03_01" target="top_040" label="看法：「東涌要拆…自己不會搬離東涌」" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D03 L35–37"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="210" source="per_T03D04_04" target="top_040" label="看法：東涌道以外近海地段將發展，憂污染破壞寧靜" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D04 L404–407"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="211" source="per_T03D06_01" target="top_040" label="看法：申請恢復東涌航線；60 年代被要求清拆屋" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D06 L79、L169–171"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="212" source="per_T03D09_01" target="top_040" label="看法：年輕一輩往島外找工作、東涌平時僅千多人" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D09 L50–53"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="213" source="per_T03D02_04" target="top_041" label="看法：媒人多是東涌人、婚前不見面；「以前沒有離婚這回事」" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D02 L134–136、L175"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="214" source="per_T03D03_10" target="top_041" label="看法：原居香港、經媒人介紹嫁入東涌" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D03 L286–288"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="215" source="per_T03D08_01" target="top_041" label="看法：同姓不婚、締婚必有名義上的媒人並贈利市錢" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D08 L177、L183–185"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="216" source="per_T03D10_03" target="top_041" label="看法：本是下嶺皮人、18 歲嫁入龍井頭" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D10 L82–83"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="217" source="per_T03D02_03" target="top_042" label="看法：長子多分田並供奉太公；村長自己為次子" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D02 L111–115、L631"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="218" source="per_T03D04_04" target="top_042" label="看法：手抄族譜第十三世至第卅一世" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D04 L340–341"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="219" source="per_T03D08_01" target="top_042" label="看法：廣／煜／禮字輩；主持分家與清明重陽祭祖" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D08 L399–403"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="220" source="per_T03D10_03" target="top_042" label="看法：以前分家只有兒子可分、女兒未嫁也無權分" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D10 L119–121"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="221" source="per_T03D02_02" target="top_043" label="看法：初一十五拜伯公和大王爺" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D02 L290–300"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="222" source="per_T03D03_05" target="top_043" label="看法：天主教徒仍燒金銀衣紙給侯王" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D03 L248–251"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="223" source="per_T03D04_03" target="top_043" label="看法：到龍井頭拜大王爺（黃家圍沒有大王爺）" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D04 L264–267"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="224" source="per_T03D06_06" target="top_043" label="看法：不信任何宗教，但每年神功戲仍出錢" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D06 L164–165"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="225" source="per_T03D09_04" target="top_043" label="看法：家中無神壇，仍每年看神功戲及拜侯王爺" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D09 L14–15"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="226" source="per_T03D10_03" target="top_043" label="看法：稱神位②為「大王伯公」；農曆二月到侯王廟作福" weight="2" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="主題看法"/>
+          <attvalue for="ea1" value="T03D10 L215、L237–239"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="227" source="per_T03D09_01" target="ins_044" label="任主席 20 多年" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D09 L42"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="228" source="per_T03D04_04" target="ins_044" label="任副主席（1974 起）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D04 L334–335"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="229" source="per_T03D06_01" target="ins_044" label="任秘書兩年" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D06 L7"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="230" source="per_T03D06_03" target="ins_044" label="任總務" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D06 L63–65"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="231" source="per_T03D06_03" target="ins_045" label="任議員" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D06 L65"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="232" source="per_T03D04_04" target="vil_013" label="村長（1972 起）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D04 L326"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="233" source="per_T03D04_04" target="vil_014" label="兼任兩村村長" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D04 L326"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="234" source="vil_014" target="vil_013" label="由同一村長管理（族譜亦同管）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D10 L153–155"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="235" source="vil_014" target="ins_046" label="隸屬（全報告唯一的行政跨區證據）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D04 L411"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="236" source="per_T03D02_03" target="vil_002" label="村長（1968 起至今）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D02 L457–458"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="237" source="per_T03D08_01" target="vil_020" label="村代表五年、投票選出、政務官監察" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D08 L355、L389、L431"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="238" source="ins_044" target="vil_047" label="管轄東涌 15–16 條村" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D09 L50–53"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="239" source="per_T03D08_01" target="ins_048" label="分家由村長主持並讓全村知道" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D08 L123–125"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="240" source="per_T03D04_04" target="ins_048" label="分家不能解決則由法庭判決" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D10 L131–133"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="241" source="ins_049" target="vil_013" label="共有：新年祭祖擺酒" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D04 L421–423"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="242" source="ins_049" target="vil_007" label="共有：設於通往下嶺皮村的道上" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D04 L18–19"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="243" source="ins_049" target="vil_014" label="共有：三村聯合會所" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="行政"/>
+          <attvalue for="ea1" value="T03D04 L421–422"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="244" source="vil_013" target="vil_014" label="跨村共拜：黃家圍無大王爺，村民到龍井頭拜" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D04 L264–267"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="245" source="per_T03D04_03" target="dei_053" label="到龍井頭拜大王爺／伯公" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D04 L264–267"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="246" source="per_T03D04_01" target="dei_053" label="拜龍井頭村之神位①" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D04 L90"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="247" source="per_T03D04_10" target="dei_051" label="到龍井頂（龍井頭）之神位拜" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D04 L154"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="248" source="per_T03D10_02" target="dei_053" label="伯公／大王爺／侯王爺稱謂混用" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D10 L61–64"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="249" source="per_T03D10_03" target="dei_053" label="稱神位②為「大王伯公」" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D10 L215"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="250" source="vil_014" target="dei_053" label="神位屬龍井頭，黃家圍村民也來拜" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D10 L219–221"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="251" source="vil_013" target="dei_053" label="黃家圍村民跨村來拜" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D10 L219–221"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="252" source="dei_050" target="vil_047" label="全東涌共同祭祀中心" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D02 L362–366；T03D04 L466–468"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="253" source="vil_002" target="dei_054" label="侯王誕／神功戲出錢（人頭計、含遷出子孫）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D02 L602–603"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="254" source="vil_007" target="dei_054" label="侯王誕／神功戲出錢（人頭計、含遷出子孫）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D03 L31–32"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="255" source="vil_016" target="dei_054" label="侯王誕／神功戲出錢（人頭計、含遷出子孫）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D06 L101–103"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="256" source="vil_020" target="dei_054" label="侯王誕／神功戲出錢（人頭計、含遷出子孫）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D08 L189"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="257" source="vil_024" target="dei_054" label="侯王誕／神功戲出錢（人頭計、含遷出子孫）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D09 L14–15"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="258" source="vil_014" target="dei_054" label="侯王誕／神功戲出錢（人頭計、含遷出子孫）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D10 L237–239"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="259" source="ins_057" target="vil_020" label="全村各家都參加的炮會" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D08 L189"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="260" source="ins_058" target="vil_002" label="炮會：東涌以外的人亦可夾錢" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D02 L575"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="261" source="vil_016" target="vil_024" label="跨村酬神：拜伯公→祠堂→玄壇古廟" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D06 L32–38"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="262" source="dei_059" target="dei_060" label="廟內神像（旁為文官、土地神）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D09 L62–63"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="263" source="vil_002" target="vil_061" label="何姓大太公葬水口，同姓一同去拜" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D02 L328–330、L424–428"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="264" source="vil_020" target="vil_062" label="始祖葬馬灣涌附近，清明重陽全姓祭祖" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D08 L65–67"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="265" source="vil_014" target="vil_063" label="太公祖先墓（因工程找不到）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D10 L145–147"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="266" source="vil_016" target="vil_064" label="五家同宗祖兄安葬古堡后山" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D06 L91–93"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="267" source="bus_065" target="dei_050" label="設水管到赤鱲角動土，請侯王來坐鎮" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="發展／工程"/>
+          <attvalue for="ea1" value="T03D10 L211–213"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="268" source="ins_066" target="dei_050" label="各村口侯王爺座鎮木箱（跨村重複模式）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="發展／工程"/>
+          <attvalue for="ea1" value="T03D02 L553；T03D03 L123、L157、L241、L314；T03D04 L290、L453"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="269" source="per_T03D09_04" target="dei_050" label="每年看神功戲及拜侯王爺（家中無神壇）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D09 L14–15"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="270" source="per_T03D09_02" target="dei_051" label="路旁侯王爺避邪、每日上香兩次" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D09 L62–64"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="271" source="per_T03D06_06" target="dei_055" label="不信宗教仍每年出錢支持神功戲" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D06 L164–165"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="272" source="per_T03D03_05" target="dei_050" label="天主教徒仍燒金銀衣紙給侯王" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D03 L248–251"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="273" source="per_T03D10_02" target="dei_067" label="東涌居民也到寶蓮寺，但較相信侯王爺" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D03 L120–121"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="274" source="per_T03D02_03" target="dei_056" label="大嫂遷馬灣涌時祖先神位隨之搬去" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D02 L631–635"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="275" source="dei_068" target="vil_016" label="眾屋即祠堂，供羅門堂上歷代祖先神位" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D06 L19–20"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="276" source="per_T03D08_01" target="dei_056" label="主持清明／重陽祭祖，每年二次" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="宗教"/>
+          <attvalue for="ea1" value="T03D08 L357–365"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="277" source="vil_016" target="vil_020" label="婚入：莫羅玉妹（較疏的表親婚姻、坐大紅花轎）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D08 L7、L305、L375–377、L423–425"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="278" source="per_T03D08_02" target="vil_016" label="娘家" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D08 L7"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="279" source="per_T03D08_02" target="vil_020" label="嫁入" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D08 L305"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="280" source="vil_024" target="vil_016" label="婚入：李婆婆（羅門李氏）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D06 L51–53"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="281" source="vil_007" target="vil_014" label="婚入：陳老太 18 歲" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D10 L82–83"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="282" source="vil_007" target="vil_002" label="婚入：孔伯(81 歲)姐姐，兼清明一同拜祖先" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D03 L114–115"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="283" source="vil_003" target="vil_002" label="婚入：李老太（本姓鄭）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D02 L124–125"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="284" source="vil_069" target="vil_002" label="婚入：李老太的新抱（結婚時 24 歲）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D02 L178–179"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="285" source="vil_008" target="vil_007" label="婚入：張美拉 18 歲、夫姓孔" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D03 L215–218"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="286" source="vil_011" target="vil_007" label="婚入：孔太(61 歲)，經媒人介紹" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D03 L286–288"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="287" source="vil_017" target="vil_016" label="婚入：羅張氏（客家人）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D06 L11、L16"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="288" source="vil_018" target="vil_016" label="婚入：郭婆婆、夫姓羅" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D06 L177–181"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="289" source="vil_070" target="vil_020" label="婚入：吳嬸" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D08 L587"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="290" source="vil_071" target="vil_013" label="婚入：黃太（姓李）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D04 L39"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="291" source="vil_072" target="vil_013" label="婚入：黃太（原文兩寫）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D04 L39"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="292" source="vil_069" target="top_041" label="招贅婚：姓楊女×姓張丈夫，夫獲女方家產" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D04 L361–366"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="293" source="vil_024" target="bus_073" label="婚出：莊朱才一女嫁往東昇" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D09 L43"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="294" source="vil_020" target="vil_009" label="婚出＋遷出：莫麗雲（大女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D08 L307"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="295" source="vil_020" target="vil_021" label="婚出＋遷出：莫麗歡（三女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D08 L315"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="296" source="vil_020" target="vil_022" label="婚出＋遷出：莫禮屏／莫麗珊" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D08 L319–321"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="297" source="vil_003" target="vil_011" label="婚後搬市區，留下 80 多歲老母" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D09 L26–28"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="298" source="vil_024" target="vil_026" label="移民美國，娶新婦才回港" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D09 L35–36"/>
+          <attvalue for="ea2" value="T03D09"/>
+        </attvalues>
+      </edge>
+      <edge id="299" source="vil_047" target="top_041" label="通則：同村／同姓不通婚、媒人介紹、婚後多遷出" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="婚姻"/>
+          <attvalue for="ea1" value="T03D02 L120–123；T03D08 L177、L183–185"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="300" source="per_T03D02_01" target="vil_016" label="清潔工作範圍（三十多年）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D02 L1–6"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="301" source="per_T03D02_01" target="vil_074" label="清潔工作範圍" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D02 L1–6"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="302" source="per_T03D02_01" target="vil_069" label="清潔工作範圍及兩個公廁" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D02 L1–6"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="303" source="per_T03D03_02" target="bus_075" label="打理馬灣涌村 101 號士多" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D03 L16"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="304" source="bus_075" target="vil_062" label="開店於（下嶺皮人經營）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D03 L16"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="305" source="per_T03D02_05" target="bus_076" label="經營福記士多、代理李錦記蠔油" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D02 L13–33、L70"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="306" source="bus_076" target="vil_007" label="開店於（上嶺皮人經營）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D02 L70"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="307" source="per_T03D02_09" target="bus_077" label="經營（由梅窩過繼來）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D02 L201–202"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="308" source="bus_078" target="vil_062" label="東主姓曾，為石榴埔兩戶姓曾之一" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D06 L85–87"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="309" source="per_T03D06_14" target="vil_062" label="現住明記士多，每朝回石榴埔餵雞" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D06 L196–197"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="310" source="per_T03D08_02" target="bus_079" label="受僱泥工（日薪 200→250）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D08 L21–23、L259–265"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="311" source="fie_034" target="bus_079" label="考古隊／僱主" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D08 L23、L259–265"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="312" source="fie_034" target="per_T03D08_05" label="住其屋（莫興財一直居馬灣涌）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D08 L261、L371"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="313" source="per_T03D06_06" target="bus_080" label="種薑花送旺角花墟" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D06 L151–155"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="314" source="per_T03D06_03" target="vil_026" label="1964 赴波士頓經營餐館酒樓夜總會" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D06 L67–79"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="315" source="per_T03D06_03" target="vil_081" label="有住所、每星期回東涌兩次" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D06 L67–79"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="316" source="per_T03D04_10" target="bus_082" label="校工及煮飯" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D04 L44–46"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="317" source="per_T03D10_02" target="bus_065" label="兩層屋下層分租給電燈公司工人" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D10 L45"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="318" source="per_T03D10_03" target="bus_073" label="過年拿生菜賣給東昇樓" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D10 L93"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="319" source="per_T03D06_01" target="ins_066" label="申請恢復東涌航線" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="經濟"/>
+          <attvalue for="ea1" value="T03D06 L79"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="320" source="per_T03D08_17" target="ins_066" label="（對照）東涌路擴闊、青馬大橋、環大嶼山道路網" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="發展／工程"/>
+          <attvalue for="ea1" value="T03D08 L475–479"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="321" source="per_T03D03_02" target="per_T03D03_01" label="父親過繼到孔吉祥大哥一房" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D03 L9"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="322" source="per_T03D03_08" target="vil_002" label="姐姐九十多歲嫁到上嶺皮" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D03 L114–115"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="323" source="per_T03D02_03" target="vil_062" label="大嫂遷馬灣涌、祖先神位隨之搬去（分家）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D02 L631–635"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="324" source="per_T03D02_03" target="vil_003" label="其中一個女婿是 䃟頭村人" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D02 L464–465"/>
+          <attvalue for="ea2" value="T03D02"/>
+        </attvalues>
+      </edge>
+      <edge id="325" source="per_T03D08_03" target="vil_020" label="無子，侄子過繼繼承、須讓全村知道" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D08 L111–119、L393–397"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="326" source="per_T03D04_06" target="per_T03D04_05" label="女朋友（下嶺皮↔黃家圍／龍井頭）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D04 L491–501"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="327" source="per_T03D04_06" target="per_T03D04_07" label="稱「阿伯」，是其鄰居的兄弟" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D04 L492"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="328" source="per_T03D04_04" target="per_T03D04_05" label="父女（細女二十多歲）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D04 L479–484"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="329" source="per_T03D03_10" target="vil_062" label="丈夫有一兄長住馬灣" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D03 L292"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="330" source="per_T03D03_02" target="ins_083" label="滿月嬰：香港擺酒、回村拜祖先、村公所五圍" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D03 L10–12"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="331" source="per_T03D08_01" target="per_T03D08_07" label="父子／父女（八名子女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D08 L307–347"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="332" source="per_T03D08_01" target="per_T03D08_09" label="父子／父女（八名子女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D08 L307–347"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="333" source="per_T03D08_01" target="per_T03D08_10" label="父子／父女（八名子女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D08 L307–347"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="334" source="per_T03D08_01" target="per_T03D08_12" label="父子／父女（八名子女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D08 L307–347"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="335" source="per_T03D08_01" target="per_T03D08_13" label="父子／父女（八名子女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D08 L307–347"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="336" source="per_T03D08_01" target="per_T03D08_14" label="父子／父女（八名子女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D08 L307–347"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="337" source="per_T03D08_01" target="per_T03D08_15" label="父子／父女（八名子女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D08 L307–347"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="338" source="per_T03D08_01" target="per_T03D08_16" label="父子／父女（八名子女）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D08 L307–347"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="339" source="per_T03D08_07" target="per_T03D08_08" label="母子（夫姓唐）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D08 L309–311"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="340" source="per_T03D08_10" target="per_T03D08_11" label="母女（夫姓張）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="親屬"/>
+          <attvalue for="ea1" value="T03D08 L317、L515–517"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="341" source="per_T03D03_08" target="per_T03D03_01" label="同名不同人：85 歲 vs 81 歲赴美入籍者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D03 L1、L102"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="342" source="per_T03D03_09" target="per_T03D03_10" label="同名不同人：廣州人 vs 61 歲香港嫁入" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D03 L105、L286"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="343" source="per_T03D06_13" target="per_T03D08_19" label="同名不同人：石榴埔 vs 莫家村" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D06 L177；T03D08 L593"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="344" source="per_T03D06_11" target="per_T03D06_14" label="可疑同一人（石榴埔 6 號 vs 祖屋／馬灣涌）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D06 L51、L194"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="345" source="per_T03D06_09" target="per_T03D06_10" label="可疑同一人／同戶（石榴埔 3 號）" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D06 L11、L27"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="346" source="per_T03D06_06" target="per_T03D06_03" label="同名不同人：門牌 37 vs 23、生平全異" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D06 L149；L61–107"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="347" source="per_T03D04_02" target="per_T03D04_03" label="同名不同人：神位主人 vs 76 歲受訪者" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D04 L194、L206"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="348" source="per_T03D06_03" target="per_T03D06_12" label="標記衝突：「羅金帶」兼指村長本人與其母" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D06 L63、L111"/>
+          <attvalue for="ea2" value="T03D06"/>
+        </attvalues>
+      </edge>
+      <edge id="349" source="per_T03D03_01" target="per_T03D04_07" label="跨報告疑為同一人" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D03 L1；T03D04 L492"/>
+          <attvalue for="ea2" value="T03D03"/>
+        </attvalues>
+      </edge>
+      <edge id="350" source="per_T03D04_11" target="per_T03D04_13" label="同名不同人：屋① 72 歲 vs 侯王廟旁原居民" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D04 L115、L505"/>
+          <attvalue for="ea2" value="T03D04"/>
+        </attvalues>
+      </edge>
+      <edge id="351" source="per_T03D08_06" target="per_T03D08_05" label="音近，待確認是否異寫" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D08 L31、L261"/>
+          <attvalue for="ea2" value="T03D08"/>
+        </attvalues>
+      </edge>
+      <edge id="352" source="dei_051" target="dei_052" label="稱謂混用：伯公／大王爺／侯王爺" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D10 L61–64、L215"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="353" source="dei_051" target="dei_053" label="稱謂混用：大王伯公" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D10 L215"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+      <edge id="354" source="bus_073" target="vil_047" label="地名異寫：東昇樓／東升酒樓／東昇" weight="1" type="directed">
+        <attvalues>
+          <attvalue for="ea0" value="異寫合併"/>
+          <attvalue for="ea1" value="T03D10 L93；T03D06 L196；T03D09 L43"/>
+          <attvalue for="ea2" value="T03D10"/>
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

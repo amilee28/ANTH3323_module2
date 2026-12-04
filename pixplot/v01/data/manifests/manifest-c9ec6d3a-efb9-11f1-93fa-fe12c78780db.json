@@ -1,0 +1,51 @@
+{
+    "version": "0.0.113",
+    "plot_id": "c9ec6d3a-efb9-11f1-93fa-fe12c78780db",
+    "output_directory": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v01",
+    "layouts": {
+        "umap": {
+            "variants": [
+                {
+                    "n_neighbors": 15,
+                    "min_dist": 0.01,
+                    "layout": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v01/data/layouts/umap-c9ec6d3a-efb9-11f1-93fa-fe12c78780db.json",
+                    "jittered": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v01/data/layouts/umap-jittered-c9ec6d3a-efb9-11f1-93fa-fe12c78780db.json"
+                }
+            ]
+        },
+        "alphabetic": {
+            "layout": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v01/data/layouts/grid-c9ec6d3a-efb9-11f1-93fa-fe12c78780db.json"
+        },
+        "grid": {
+            "layout": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v01/data/layouts/rasterfairy-c9ec6d3a-efb9-11f1-93fa-fe12c78780db.json"
+        },
+        "categorical": false,
+        "date": false,
+        "geographic": null,
+        "custom": null
+    },
+    "initial_layout": "umap",
+    "point_sizes": {
+        "min": 0,
+        "grid": 0.07692307692307693,
+        "max": 0.09230769230769231,
+        "scatter": 0.015384615384615385,
+        "initial": 0.015384615384615385,
+        "categorical": 0.046153846153846156,
+        "geographic": 0.0019230769230769232
+    },
+    "imagelist": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v01/data/imagelists/imagelist-c9ec6d3a-efb9-11f1-93fa-fe12c78780db.json",
+    "atlas_dir": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v01/data/atlases/c9ec6d3a-efb9-11f1-93fa-fe12c78780db",
+    "metadata": true,
+    "default_hotspots": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v01/data/hotspots/hotspot-c9ec6d3a-efb9-11f1-93fa-fe12c78780db.json",
+    "custom_hotspots": "/Users/leehoiching/WorkBuddy AI/2026-12-03-00-26-14/xuncunji_site/pixplot/v01/data/hotspots/user_hotspots.json",
+    "gzipped": false,
+    "config": {
+        "sizes": {
+            "atlas": 2048,
+            "cell": 32,
+            "lod": 128
+        }
+    },
+    "creation_date": "04-December-2026-16:08:07"
+}
