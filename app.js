@@ -35,10 +35,9 @@ function highlightContext(text, keyword, collocates) {
   });
 }
 
-/* revealApp() is defined together with the tab router further below so the
-   intro always lands on 田野筆記 even though 說明 is the leftmost tab. */
-document.getElementById('enterBtn').addEventListener('click', () => revealApp());
-document.getElementById('skipIntroBtn').addEventListener('click', () => revealApp());
+/* The site no longer has an opening animation: the app is shown straight away
+   and lands on 說明 unless a hash asks for another tab. */
+let mapFitted = false;
 
 const TAB_TO_PAGE = {
   about: 'about-page', notes: 'map-page', photos: 'map-page',
@@ -53,44 +52,45 @@ function activateTab(tab) {
   document.querySelectorAll('.page').forEach(page => page.classList.toggle('active', page.id === pageId));
   if (tab === 'notes' || tab === 'photos') {
     if (window.setExploreMode) window.setExploreMode(tab);
-    setTimeout(() => map && map.invalidateSize(), 30);
+    setTimeout(() => {
+      if (!map) return;
+      map.invalidateSize();
+      if (!mapFitted) { map.fitBounds(MAP_BOUNDS); mapFitted = true; }
+    }, 30);
   }
 }
 
-/* Deep links from the standalone homepage (home/index.html): skip the intro
-   and land straight on the requested tab. */
+/* Deep links from the standalone homepage (home/index.html). */
 const HASH_TAB = { '#archive': 'archive', '#people': 'people', '#about': 'about', '#notes': 'notes' };
 
-/* Intro always lands on 田野筆記, even though 說明 is the leftmost tab. */
-function revealApp() {
-  document.getElementById('intro').classList.add('hidden');
-  document.getElementById('app').classList.add('ready');
-  setTimeout(() => { document.getElementById('intro').style.display = 'none'; }, 850);
-  if (!map) {
-    initMap();
+function bootApp() {
+  const app = document.getElementById('app');
+  if (app) app.classList.add('ready');
+
+  const tab = HASH_TAB[location.hash] || 'about';
+  if (!map) initMap();
+  if (tab === 'notes' || tab === 'photos') {
     requestAnimationFrame(() => {
       if (!map) return;
       map.invalidateSize();
       map.fitBounds(MAP_BOUNDS);
+      mapFitted = true;
     });
-  } else { map.invalidateSize(); map.fitBounds(MAP_BOUNDS); }
+  }
   if (location.hash === '#pixplot') openPixplot();
-  else activateTab(HASH_TAB[location.hash] || 'notes');
+  else activateTab(tab);
 }
 
 document.querySelectorAll('.tab-btn').forEach(btn => {
   btn.addEventListener('click', () => activateTab(btn.dataset.tab));
 });
 
-/* Arriving from the standalone homepage with a hash: go straight in.
-   Deferred to DOMContentLoaded so the later const declarations in this file
-   (VILLAGE_ICON and friends) and photo-mode.js are initialised first. */
-if (HASH_TAB[location.hash]) {
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', revealApp, { once: true });
-  } else {
-    setTimeout(revealApp, 0);
-  }
+/* Deferred so the later const declarations in this file (VILLAGE_ICON and
+   friends) and photo-mode.js are initialised before the map is built. */
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', bootApp, { once: true });
+} else {
+  setTimeout(bootApp, 0);
 }
 
 document.querySelectorAll('.archive-tab').forEach(btn => {
@@ -127,7 +127,7 @@ function openPixplot() {
 
 /* PixPlot is reached only through 圖片檔案庫 → PixPlot 村落影像地圖.
    The old header link and photo-view banner were duplicate entries and were
-   removed; #pixplot still routes here via revealApp(). */
+   removed; #pixplot still routes here via bootApp(). */
 function renderPixplotCards() {
   const host = document.getElementById('pixplotCards');
   if (!host || typeof PIXPLOT_CARDS === 'undefined') return;
