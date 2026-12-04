@@ -20,7 +20,7 @@
   <a href='../index.html' style="color:#eab755;text-decoration:none;">← 村落影像地圖</a>
   <span style="color:#7d8b88;">|</span>
   <span style="color:#f0e6cf;">龍井頭 · 5 個分群</span>
-  <a id='xuncunjiSiteLink' href='../../index.html' style="color:#9fb5b1;text-decoration:none;">尋村記 ↗</a>
+  <a id='xuncunjiSiteLink' href='../../archive.html' style="color:#9fb5b1;text-decoration:none;">尋村記 ↗</a>
 </div>
 
     <!-- version: 0.0.113 -->
@@ -656,7 +656,7 @@
   var inTree = location.pathname.indexOf('/pixplot/') > -1;
   var ref = document.referrer || '';
   var siteRef = ref && ref.indexOf('/pixplot/') === -1 && ref.indexOf('/static-html/') > -1;
-  if (inTree) a.href = '../../index.html';
+  if (inTree) a.href = '../../archive.html';
   else if (siteRef) a.href = ref;
   else a.style.display = 'none';
 })();

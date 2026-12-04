@@ -60,7 +60,7 @@ function activateTab(tab) {
   }
 }
 
-/* Deep links from the standalone homepage (home/index.html). */
+/* Deep links from the photo-wall homepage (index.html). */
 const HASH_TAB = { '#archive': 'archive', '#people': 'people', '#about': 'about', '#notes': 'notes' };
 
 function bootApp() {

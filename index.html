@@ -6,372 +6,59 @@
   <meta name="description" content="尋村記 — 1992年東涌鄉村田野檔案：從現代都市，回到舊時村落；從一張地圖，走進一段段口述記憶。">
   <title>尋村記 — 1992年東涌鄉村田野檔案</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="vendor/leaflet-markercluster/MarkerCluster.css">
-  <link rel="stylesheet" href="vendor/leaflet-markercluster/MarkerCluster.Default.css">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
-  <div id="app" class="app">
-    <header class="site-header">
-      <a class="brand" href="home/index.html" title="前往相片牆首頁">
-        <div class="brand-seal">尋</div>
-        <div class="brand-text">
-          <div class="brand-title">尋村記</div>
-          <div class="brand-subtitle">1992年東涌鄉村田野檔案</div>
-        </div>
-      </a>
-      <nav class="main-tabs" aria-label="主要分頁">
-        <button class="tab-btn" data-tab="about" type="button">
-          <span class="tab-icon">✦</span> 說明
-        </button>
-        <button class="tab-btn active" data-tab="notes" type="button">
-          <span class="tab-icon">◎</span> 田野筆記
-        </button>
-        <button class="tab-btn" data-tab="photos" type="button">
-          <span class="tab-icon">▣</span> 田野照片
-        </button>
-        <button class="tab-btn" data-tab="people" type="button">
-          <span class="tab-icon">❖</span> 人物關係網絡
-        </button>
-        <button class="tab-btn" data-tab="archive" type="button">
-          <span class="tab-icon">▤</span> 檔案庫
-        </button>
-      </nav>
-      <div class="header-meta">
-        <span class="status-dot"></span>
-        <span>田野資料 · 1992</span>
-      </div>
-    </header>
+  <div id="wall" class="drift-wall" aria-hidden="true"></div>
+  <div class="veil" aria-hidden="true"></div>
 
-    <section id="about-page" class="page about-page" aria-label="說明">
-      <div class="about-shell">
-        <div class="about-kicker">ABOUT / 關於本站</div>
-        <h1>一座時光渡口</h1>
-        <div class="about-prose">
-          <p>在推土機駛入、新市鎮與赤鱲角機場拔地而起之前，1992年的東涌，仍是一片依山傍海、田陌縱橫的寧靜鄉土。《尋村記：1992年東涌鄉村田野檔案》是一場穿越三十餘載時光的回望，我們透過當年走進村落的田野手記與泛黃的紀實相片，得以一窺散落於大小村落的生活碎片。</p>
-          <p>當今日的東涌已化作繁華門戶，願這座數位檔案庫能成為一座時光渡口，帶你沿著1992年的村徑與河涌，重新走進那片即將被現代化浪潮改寫的舊日風景，留住東涌最本真的鄉土溫度。</p>
-        </div>
-        <div class="about-scope">
-          <p>本網站使用了香港中文大學人類學系1992年田野調查的部份相關檔案，運用Voyant, VOS viewer, pixplot, Pixplot, Gephi, QGIS 處理文字、地理數據資料與視覺化呈現</p>
-          <div class="about-tools">
-            <span>Voyant</span><span>VOS viewer</span><span>pixplot</span><span>Pixplot</span><span>Gephi</span><span>QGIS</span>
-          </div>
-          <p>田野筆記分頁使用了：</p>
-          <ul class="about-codes">
-            <li>T03D02</li><li>T03D03</li><li>T03D04</li><li>T03D06</li>
-            <li>T03D08</li><li>T03D09</li><li>T03D10</li>
-          </ul>
-          <p>田野照片則選取B01-B25所有與村落或古蹟相關內容。</p>
-          <p>詳情請參考檔案庫分頁，十分感謝你的使用和閱讀！</p>
-        </div>
-      </div>
-    </section>
+  <main class="hero">
+    <h1 class="hero-title">尋村記</h1>
+    <p class="hero-sub">1992年東涌鄉村田野檔案</p>
+    <p class="hero-en">1992 Tung Chung Village Field Archive</p>
+    <div class="hero-rule" aria-hidden="true"></div>
+    <p class="hero-quote">從現代都市，回到舊時村落；<br>從一張地圖，走進一段段口述記憶。</p>
+    <a class="hero-enter" href="archive.html">進入檔案 <span aria-hidden="true">→</span></a>
+  </main>
 
-    <section id="map-page" class="page active" aria-label="地圖頁">
-      <div class="workspace">
-        <aside class="panel layer-panel" aria-label="篩選與圖層">
-          <div class="panel-head">
-            <div>
-              <div class="panel-kicker">EXPLORE</div>
-              <h2 id="panelTitle">田野筆記</h2>
-            </div>
-            <div class="panel-head-actions">
-              <button id="toggleLayerPanelBtn" class="mini-btn icon-btn" type="button" title="收起面板">«</button>
-            </div>
-          </div>
+  <div class="hero-foot">田野筆記 · 文字探勘 · 共詞網絡 · 歷史地圖</div>
 
-          <div class="panel-switch" role="tablist" aria-label="面板切換">
-            <button class="panel-switch-btn active" data-panel="filters" type="button" role="tab" aria-selected="true">篩選 Filters</button>
-            <button class="panel-switch-btn" data-panel="layers" type="button" role="tab" aria-selected="false">圖層 Layers</button>
-          </div>
+  <script src="driftwall.js"></script>
+  <script>
+    /* 相片：1992 年田野調查掃描檔，已校正方向並裁去白邊／灰邊 */
+    const PHOTOS = [
+      'B18P21', 'B19P08', 'B19P23', 'B01P12', 'B02P18', 'B02P27',
+      'B03P04', 'B03P16', 'B04P07', 'B04P13', 'B06P22', 'B08P09',
+      'B09P25', 'B11P10', 'B12P23', 'B14P07', 'B15P05', 'B15P10',
+      'B16P21', 'B17P08', 'B17P17', 'B18P29', 'B19P15', 'B02P09'
+    ].map(code => ({
+      image: 'photos/' + code + '.jpg',
+      title: '田野相片 ' + code
+    }));
 
-          <div id="filtersView" class="panel-view active">
-            <p class="filter-intro">Use the filters to compare what was photographed, where, and with what degree of spatial certainty.</p>
-
-            <div class="filter-stack">
-              <section class="filter-block">
-                <div class="filter-head"><span class="filter-num">1</span><h3>Place</h3></div>
-                <div id="placeChips" class="chips" role="group" aria-label="Place filter"></div>
-              </section>
-
-              <section class="filter-block">
-                <div class="filter-head"><span class="filter-num">2</span><h3>Subject</h3></div>
-                <div id="subjectChips" class="chips" role="group" aria-label="Subject filter"></div>
-              </section>
-
-              <section class="filter-block">
-                <div class="filter-head"><span class="filter-num">3</span><h3>Location precision</h3></div>
-                <div id="precisionChips" class="chips" role="group" aria-label="Location precision filter"></div>
-                <dl id="precisionHelp" class="precision-help"></dl>
-              </section>
-            </div>
-
-            <div class="filter-actions">
-              <button id="uncertainBtn" class="ghost-btn" type="button" aria-pressed="false">Show uncertain locations</button>
-              <button id="resetBtn" class="ghost-btn" type="button">Reset</button>
-            </div>
-
-            <div class="result-bar">
-              <span id="resultCount">—</span>
-              <span id="resultScope" class="result-scope"></span>
-            </div>
-            <div id="resultList" class="result-list"></div>
-          </div>
-
-          <div id="layersView" class="panel-view">
-            <p class="panel-note">勾選顯示 · 拖曳排序 · 滑桿調整透明度</p>
-            <div id="layerList" class="layer-list"></div>
-            <div class="panel-foot">
-              <button id="resetOrderBtn" class="mini-btn" type="button">重設次序</button>
-              <button id="fitBoundsBtn" class="mini-btn primary" type="button">全覽地圖</button>
-            </div>
-          </div>
-
-          <button id="reopenLayerBtn" class="reopen-layer" type="button" title="展開面板">面板 »</button>
-        </aside>
-
-        <main class="map-stage">
-          <div id="map"></div>
-          <div class="map-topbar">
-            <div class="map-coordinate" id="mapCoordinate">22.2740° N · 113.9340° E</div>
-          </div>
-          <div class="map-legend" id="mapLegend"></div>
-          <div class="map-hint" id="mapHint">點擊村落標記，於右側開啟 VOSviewer 共詞網絡</div>
-        </main>
-
-        <aside class="panel detail-panel" aria-label="詳情">
-          <div class="panel-head detail-head">
-            <div>
-              <div class="panel-kicker" id="detailKicker">RECORD</div>
-              <h2 id="detailTitle">村落檔案</h2>
-            </div>
-            <span id="detailBadge" class="detail-badge">等待選取</span>
-          </div>
-          <div id="detailContent" class="detail-content"></div>
-          <div id="photoNav" class="photo-nav" hidden>
-            <button id="prevPhotoBtn" class="photo-nav-btn" type="button" title="上一張（同一叢集）">‹</button>
-            <span id="photoNavPos" class="photo-nav-pos">—</span>
-            <button id="nextPhotoBtn" class="photo-nav-btn" type="button" title="下一張（同一叢集）">›</button>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section id="people-page" class="page people-page" aria-label="人物關係網絡">
-      <div class="people-shell">
-        <div class="people-hero">
-          <div class="panel-kicker">SOCIAL NETWORK / 人物關係</div>
-          <h1>人物關係網絡</h1>
-          <p id="peopleIntro">以 1992 年田野報告中的人物為節點、關係為連線，重構村落之間的人際網絡。</p>
-        </div>
-        <div class="people-status">
-          <span class="people-status-tag" id="peopleStage">階段 01 / 人物盤點</span>
-          <span id="peopleStatusText">田野報告 7 份 · 具名人物與稱謂人物 · 跨村落聯繫已逐條標註</span>
-        </div>
-        <div id="peopleSummary" class="people-summary"></div>
-
-        <div class="people-subtabs" role="tablist" aria-label="人物關係網絡子分頁">
-          <button class="people-subtab active" data-people-view="analysis" type="button" role="tab" aria-selected="true">跨村落分析結果</button>
-          <button class="people-subtab" data-people-view="list" type="button" role="tab" aria-selected="false">逐報告人物清單</button>
-          <button class="people-subtab" data-people-view="graph" type="button" role="tab" aria-selected="false">人物關係網絡</button>
-        </div>
-
-        <div id="peopleViewAnalysis" class="people-subview active">
-          <h2 class="people-h2">主題分析</h2>
-          <p class="people-subhint">四個主題在七份田野報告中的收錄強度；表格以「強／中／弱」分類，滑過儲存格可看原始收錄摘記。</p>
-          <div id="peopleThemes" class="people-themes"></div>
-          <div id="peopleMatrix" class="people-matrix"></div>
-          <h2 class="people-h2">跨村落聯繫 · 逐類證據</h2>
-          <div id="peopleCross" class="people-cross"></div>
-        </div>
-
-        <div id="peopleViewList" class="people-subview">
-          <h2 class="people-h2">逐報告人物清單</h2>
-          <div id="peopleReports" class="people-reports"></div>
-          <h2 class="people-h2">姓名異寫與同名判定</h2>
-          <div id="peopleAliases" class="people-aliases"></div>
-          <h2 class="people-h2">調查隊與資料來源</h2>
-          <div id="peopleFieldwork" class="people-fieldwork"></div>
-        </div>
-
-        <div id="peopleViewGraph" class="people-subview">
-          <h2 class="people-h2">人物關係網絡 · Force Atlas 2</h2>
-          <div id="peopleGraph" class="people-graph"></div>
-          <h2 class="people-h2">Gephi 網絡資料與建模建議</h2>
-          <div id="peopleModel" class="people-model"></div>
-        </div>
-
-        <div class="people-note" id="peopleNote"></div>
-      </div>
-    </section>
-
-    <section id="archive-page" class="page archive-page" aria-label="檔案庫">
-      <div class="archive-shell">
-        <div id="assetNotice" class="asset-notice" hidden>
-          <strong>下載在此環境被攔截</strong>
-          <span>目前以預覽面板開啟，面板只提供網頁檔案，<code>.pdf</code> / <code>.txt</code> 會被擋。
-          以本機直接開啟 <code>index.html</code>，或經本機伺服器瀏覽，下載即可正常運作。</span>
-        </div>
-        <div class="archive-header">
-          <div>
-            <div class="panel-kicker">ARCHIVE</div>
-            <h1>田野檔案庫</h1>
-            <p>原始田野筆記、逐頁轉錄稿、村落分類檔與圖像資料。</p>
-          </div>
-          <div class="archive-stats">
-            <div><strong>10</strong><span>原始 PDF</span></div>
-            <div><strong>7</strong><span>逐頁轉錄</span></div>
-            <div><strong>10</strong><span>村落分類檔</span></div>
-            <div><strong>—</strong><span>圖片待補</span></div>
-          </div>
-        </div>
-
-        <div class="archive-tabs" aria-label="檔案庫分類">
-          <button class="archive-tab active" data-archive="text" type="button">文字檔案庫</button>
-          <button class="archive-tab" data-archive="image" type="button">圖片檔案庫</button>
-        </div>
-
-        <div id="textArchive" class="archive-view active">
-          <div class="archive-section-head">
-            <div>
-              <h2>原始田野筆記 PDF</h2>
-              <p>T03D01–T03D10，可於頁面預覽逐頁翻閱或下載原始 PDF。</p>
-            </div>
-            <span class="section-index">01 / PDF</span>
-          </div>
-          <div id="pdfGrid" class="card-grid"></div>
-
-          <div class="archive-section-head spaced">
-            <div>
-              <h2>原始田野筆記逐頁轉錄</h2>
-              <p>依原稿頁序逐頁辨識的手寫轉錄稿，保留頁碼、頁首記號與 [辨識不清] 標記，未經斷詞。</p>
-            </div>
-            <span class="section-index">02 / TRANSCRIPT</span>
-          </div>
-          <div id="transcriptGrid" class="card-grid compact"></div>
-
-          <div class="archive-section-head spaced">
-            <div>
-              <h2>文字分割檔</h2>
-              <p>按原始田野筆記頁碼進行標點符號刪減及詞彙分割的 UTF-8 文字檔。</p>
-            </div>
-            <span class="section-index">03 / SOURCE TXT</span>
-          </div>
-          <div id="extraGrid" class="card-grid compact"></div>
-
-          <div class="archive-section-head spaced">
-            <div>
-              <h2>村落分類檔</h2>
-              <p>依村落整理的可下載 TXT 檔案。</p>
-            </div>
-            <span class="section-index">04 / TXT</span>
-          </div>
-          <div id="txtGrid" class="card-grid"></div>
-        </div>
-
-        <div id="imageArchive" class="archive-view image-view">
-          <div class="archive-section-head">
-            <div>
-              <h2>田野照片</h2>
-              <p>1992 年田野調查相片：按所涉村落歸類，或以 PixPlot 影像特徵分群瀏覽。</p>
-            </div>
-            <span class="section-index">05 / PHOTO</span>
-          </div>
-
-          <div class="image-subtabs" role="tablist" aria-label="圖片檔案庫子分頁">
-            <button class="image-subtab active" data-image-view="photos" type="button" role="tab" aria-selected="true">相片歸類</button>
-            <button class="image-subtab" data-image-view="pixplot" type="button" role="tab" aria-selected="false">PixPlot 村落影像地圖</button>
-          </div>
-
-          <div id="imagePhotosView" class="image-subview active">
-            <div class="photo-index-bar">
-              <div id="photoIndexChips" class="chips"></div>
-              <span id="photoIndexCount" class="photo-index-count"></span>
-            </div>
-            <div id="photoGroups" class="photo-groups"></div>
-          </div>
-
-          <div id="imagePixplotView" class="image-subview">
-            <div class="pixplot-intro">
-              <p>把 1992 年田野相片交給影像特徵去看：每張相片先取出 Inception 視覺特徵，再以 UMAP 投影到二維平面，最後用 KMeans 分群。九個村落各自獨立運算、各自一個 PixPlot，分群數都限定在 5–7 組。點選任一張相片可看原圖、相片說明、拍攝日期，以及連回 Google Drive 原檔的連結。</p>
-              <div class="pixplot-stats">
-                <span><b>9</b> 個獨立 PixPlot</span><span><b>5–7</b> 個分群／村</span>
-                <span><b>465</b> 張相片（依村落分組計）</span><span><b>423</b> 張不重複相片</span>
-              </div>
-            </div>
-            <div id="pixplotCards" class="pixplot-cards"></div>
-            <div class="pixplot-note">
-              <b>範圍</b>：只收錄圖片檔案庫中列出的九個村落；歸在「其他」、沒有村落標記的 70 張相片不在這批 PixPlot 之內。一張相片若同時牽涉兩個村落，會分別出現在兩個村落的地圖中。<br>
-              <b>開啟方式</b>：PixPlot 透過 XHR 讀取影像 atlas，請用預覽面板或本機 HTTP 伺服器瀏覽；直接以 <code>file://</code> 開啟 <code>index.html</code> 會被瀏覽器的同源限制擋下而無法載入影像。
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <footer class="site-footer">
-      <span>尋村記：1992年東涌鄉村田野檔案</span>
-      <span>文字分析 · 地圖整合 · VOSviewer 共詞網絡</span>
-    </footer>
-  </div>
-
-  <div id="vosModal" class="modal vos-modal" hidden>
-    <div class="modal-backdrop" data-close-vos></div>
-    <div class="modal-card vos-card">
-      <div class="modal-head">
-        <div>
-          <div class="panel-kicker">VOSVIEWER NETWORK</div>
-          <h3 id="vosZoomTitle">共詞網絡 · 放大查看</h3>
-        </div>
-        <button id="closeVosBtn" class="mini-btn" type="button">關閉</button>
-      </div>
-      <div class="vos-zoom-body"><img id="vosZoomImg" src="" alt="VOSviewer network enlarged"></div>
-    </div>
-  </div>
-
-  <div id="pdfModal" class="modal pdf-modal" hidden>
-    <div class="modal-backdrop" data-close-pdf></div>
-    <div class="modal-card pdf-card">
-      <div class="modal-head">
-        <div>
-          <div class="panel-kicker">FIELD NOTE PREVIEW</div>
-          <h3 id="pdfModalTitle">田野筆記</h3>
-        </div>
-        <div class="pdf-head-actions">
-          <span id="pdfPageLabel" class="pdf-page-label">—</span>
-          <a id="pdfDownload" class="text-link" href="#" download>下載 PDF</a>
-          <button id="closePdfBtn" class="mini-btn" type="button">關閉</button>
-        </div>
-      </div>
-      <div class="pdf-stage">
-        <button id="pdfPrevBtn" class="pdf-nav-btn" type="button" title="上一頁">‹</button>
-        <div class="pdf-page-wrap">
-          <img id="pdfPageImg" alt="田野筆記頁面" src="">
-        </div>
-        <button id="pdfNextBtn" class="pdf-nav-btn" type="button" title="下一頁">›</button>
-      </div>
-    </div>
-  </div>
-
-  <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="vendor/leaflet-markercluster/leaflet.markercluster.js"></script>
-  <script src="assets/data/hydrographyData.js"></script>
-  <script src="assets/data/roadsData.js"></script>
-  <script src="assets/data/railwaysData.js"></script>
-  <script src="assets/data/villageAreasData.js"></script>
-  <script src="assets/data/villagePointsData.js"></script>
-  <script src="assets/data/heritageData.js"></script>
-  <script src="assets/data/buildings1992Data.js"></script>
-  <script src="assets/data/keywordsData.js"></script>
-  <script src="assets/data/heritageInfo.js"></script>
-  <script src="assets/data/photoPointsData.js"></script>
-  <script src="assets/data/pixplotCardsData.js"></script>
-  <script src="assets/data/peopleData.js"></script>
-  <script src="assets/data/peopleGraphData.js"></script>
-  <script src="assets/archive/pdfpages/manifest.js"></script>
-  <script src="app.js"></script>
-  <script src="photo-mode.js"></script>
-  <script src="people-page.js"></script>
+    initDriftWall(document.getElementById('wall'), PHOTOS, {
+      columns: 5,
+      tileWidth: 210,
+      tileHeight: 140,
+      gap: 16,
+      radius: 10,
+      tilt: 18,
+      turn: -15,
+      perspective: 1150,
+      depth: 140,
+      speed: 30,
+      direction: 'up',
+      variance: 0.5,
+      parallax: 0.55,
+      lift: 56,
+      fade: 0.74,
+      dim: 0.82,
+      grayscale: false,
+      overlayColor: '#0a1416'
+    });
+  </script>
 </body>
 </html>
