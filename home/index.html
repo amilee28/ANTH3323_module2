@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="尋村記 — 1992年東涌鄉村田野檔案：從現代都市，回到舊時村落；從一張地圖，走進一段段口述記憶。">
+  <title>尋村記 — 1992年東涌鄉村田野檔案</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <div id="wall" class="drift-wall" aria-hidden="true"></div>
+  <div class="veil" aria-hidden="true"></div>
+
+  <main class="hero">
+    <h1 class="hero-title">尋村記</h1>
+    <p class="hero-sub">1992年東涌鄉村田野檔案</p>
+    <p class="hero-en">1992 Tung Chung Village Field Archive</p>
+    <div class="hero-rule" aria-hidden="true"></div>
+    <p class="hero-quote">從現代都市，回到舊時村落；<br>從一張地圖，走進一段段口述記憶。</p>
+    <a class="hero-enter" href="../index.html#archive">進入檔案 <span aria-hidden="true">→</span></a>
+  </main>
+
+  <div class="hero-foot">田野筆記 · 文字探勘 · 共詞網絡 · 歷史地圖</div>
+
+  <script src="driftwall.js"></script>
+  <script>
+    /* 相片：1992 年田野調查掃描檔，已校正方向並裁去白邊／灰邊 */
+    const PHOTOS = [
+      'B18P21', 'B19P08', 'B19P23', 'B01P12', 'B02P18', 'B02P27',
+      'B03P04', 'B03P16', 'B04P07', 'B04P13', 'B06P22', 'B08P09',
+      'B09P25', 'B11P10', 'B12P23', 'B14P07', 'B15P05', 'B15P10',
+      'B16P21', 'B17P08', 'B17P17', 'B18P29', 'B19P15', 'B02P09'
+    ].map(code => ({
+      image: 'photos/' + code + '.jpg',
+      title: '田野相片 ' + code
+    }));
+
+    initDriftWall(document.getElementById('wall'), PHOTOS, {
+      columns: 5,
+      tileWidth: 210,
+      tileHeight: 140,
+      gap: 16,
+      radius: 10,
+      tilt: 18,
+      turn: -15,
+      perspective: 1150,
+      depth: 140,
+      speed: 30,
+      direction: 'up',
+      variance: 0.5,
+      parallax: 0.55,
+      lift: 56,
+      fade: 0.74,
+      dim: 0.82,
+      grayscale: false,
+      overlayColor: '#0a1416'
+    });
+  </script>
+</body>
+</html>

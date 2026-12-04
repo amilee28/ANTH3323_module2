@@ -57,6 +57,10 @@ function activateTab(tab) {
   }
 }
 
+/* Deep links from the standalone homepage (home/index.html): skip the intro
+   and land straight on the requested tab. */
+const HASH_TAB = { '#archive': 'archive', '#people': 'people', '#about': 'about', '#notes': 'notes' };
+
 /* Intro always lands on 田野筆記, even though 說明 is the leftmost tab. */
 function revealApp() {
   document.getElementById('intro').classList.add('hidden');
@@ -71,12 +75,23 @@ function revealApp() {
     });
   } else { map.invalidateSize(); map.fitBounds(MAP_BOUNDS); }
   if (location.hash === '#pixplot') openPixplot();
-  else activateTab('notes');
+  else activateTab(HASH_TAB[location.hash] || 'notes');
 }
 
 document.querySelectorAll('.tab-btn').forEach(btn => {
   btn.addEventListener('click', () => activateTab(btn.dataset.tab));
 });
+
+/* Arriving from the standalone homepage with a hash: go straight in.
+   Deferred to DOMContentLoaded so the later const declarations in this file
+   (VILLAGE_ICON and friends) and photo-mode.js are initialised first. */
+if (HASH_TAB[location.hash]) {
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', revealApp, { once: true });
+  } else {
+    setTimeout(revealApp, 0);
+  }
+}
 
 document.querySelectorAll('.archive-tab').forEach(btn => {
   btn.addEventListener('click', () => {
