@@ -288,11 +288,34 @@ function initMap() {
       marker.bindTooltip(
         `<div class="tip-card"><div class="tip-kicker">VILLAGE · ${escapeHtml(p.village_id)}</div>` +
         `<div class="tip-title">${escapeHtml(p.village_name)}</div>` +
-        `<div class="tip-terms">${kd.slice(0, 3).map((k, i) => `<span class="tip-term">${i + 1}. ${escapeHtml(k.term)} <b>${k.count}</b></span>`).join('')}</div>` +
+        `<div class="tip-terms-label">Keywords</div>` +
+        `<div class="tip-terms">${kd.slice(0, 3).map((k, i) => {
+          const cols = (k.collocates || []).slice(0, 4);
+          const colLine = cols.length
+            ? `<div class="tip-colloc">Collocates: ${cols.map(c => `${escapeHtml(c.term)}（${c.count}）`).join('、')}${(k.collocates || []).length > cols.length ? ' …' : ''}</div>`
+            : '';
+          return `<div class="tip-term"><div class="tip-term-row"><span>${i + 1}. ${escapeHtml(k.term)}</span><b>${k.count}</b></div>${colLine}</div>`;
+        }).join('')}</div>` +
         `<div class="tip-hint">點擊開啟完整檔案 →</div></div>`,
         { className: 'rich-tip', direction: 'top', offset: [0, -4], opacity: 1 }
       );
       marker.on('click', () => selectVillage(feature, marker));
+      /* The tip is wide (keywords + collocates), so flip it sideways when the
+         pin sits near the left/right edge of the stage instead of letting it
+         get clipped by the map container. */
+      marker.on('tooltipopen', () => {
+        const tip = marker.getTooltip();
+        if (!tip) return;
+        const pt = map.latLngToContainerPoint(marker.getLatLng());
+        const w = map.getSize().x;
+        let dir = 'top';
+        if (pt.x > w * 0.66) dir = 'left';
+        else if (pt.x < w * 0.34) dir = 'right';
+        if (tip.options.direction !== dir) {
+          tip.options.direction = dir;
+          if (typeof tip._setPosition === 'function') tip._setPosition();
+        }
+      });
       villageMarkerMap.set(p.village_id, marker);
       return marker;
     }
