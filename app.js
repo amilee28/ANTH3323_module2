@@ -645,6 +645,15 @@ const EXTRA_TXT = [
   'T03D06_segmented_UTF8.txt', 'T03D08_segmented_UTF8.txt', 'T03D09_segmented_UTF8.txt',
   'T03D10_segmented_UTF8.txt', 'T03_all_segmented_UTF8.txt', '_manifest.txt'
 ];
+const TRANSCRIPT_FILES = [
+  { code: 'T03D02', village: '上嶺皮村', pages: 29 },
+  { code: 'T03D03', village: '下嶺皮村', pages: 18 },
+  { code: 'T03D04', village: '黃家圍', pages: 24 },
+  { code: 'T03D06', village: '石榴埔村', pages: 10 },
+  { code: 'T03D08', village: '莫家村', pages: 22 },
+  { code: 'T03D09', village: '石門甲村', pages: 5 },
+  { code: 'T03D10', village: '龍井頭', pages: 8 }
+];
 
 function buildArchive() {
   document.getElementById('pdfGrid').innerHTML = PDF_FILES.map(item => `
@@ -661,12 +670,24 @@ function buildArchive() {
     </article>`).join('');
 
   /* TXT grids: download only (no preview) */
+  document.getElementById('transcriptGrid').innerHTML = TRANSCRIPT_FILES.map(item => `
+    <article class="file-card compact">
+      <div>
+        <div class="file-type">UTF-8 TXT · 逐頁轉錄</div>
+        <div class="file-name">${escapeHtml(item.code)} · ${escapeHtml(item.village)}</div>
+        <div class="file-desc">原始田野筆記逐頁轉錄 · ${item.pages} 頁 · 未斷詞</div>
+      </div>
+      <div class="file-actions">
+        <a class="file-action" href="assets/archive/transcript/${encodeURIComponent(item.code + '_transcript_UTF8.txt')}" download>下載 TXT</a>
+      </div>
+    </article>`).join('');
+
   document.getElementById('txtGrid').innerHTML = VILLAGE_TXT.map(([file, label]) => `
     <article class="file-card">
       <div>
-        <div class="file-type">TXT · SEGMENTED</div>
+        <div class="file-type">TXT · 村落分類</div>
         <div class="file-name">${escapeHtml(label)}</div>
-        <div class="file-desc">村里分段文字檔 · ${escapeHtml(file)}</div>
+        <div class="file-desc">村落分類檔 · ${escapeHtml(file)}</div>
       </div>
       <div class="file-actions">
         <a class="file-action" href="assets/archive/txt/${encodeURIComponent(file)}" download>下載 TXT</a>
