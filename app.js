@@ -721,7 +721,7 @@ function buildArchive() {
     <article class="file-card compact">
       <div>
         <div class="file-type">UTF-8 TXT · 逐頁轉錄</div>
-        <div class="file-name">${escapeHtml(item.code)} · ${escapeHtml(item.village)}</div>
+        <div class="file-name">${escapeHtml(item.code)}</div>
         <div class="file-desc">原始田野筆記逐頁轉錄 · ${item.pages} 頁 · 未斷詞</div>
       </div>
       <div class="file-actions">
